@@ -83,7 +83,7 @@ The VSCO table (in `scripts/vsco.py`):
 | In the library | Extraction | The instrument |
 |---|---|---|
 | Sustained winds (Sus, Vib, NV) | `--held` | solo, overlapping notes slurred; the measured vibrato is the default |
-| Organ | `--held --poly` | plays chords |
+| Organ, harmonica | `--held --poly` | plays chords; a reed or pipe per note, so notes never slide into each other |
 | Sustained solo strings | `--held --poly` | **a bow stroke per note**. Strings joined into one line with only the pitch moving sound like a synthesizer |
 | Sustained string sections | `--held --ensemble 4` | four voices per note, about 10 cents apart |
 | Spiccato | `--held <long notes> --strokes <spiccato>` | every note is one stroke. Spiccato is not "struck and left to ring": extracted as a struck instrument it sounds plucked |
@@ -161,7 +161,7 @@ Taking a note apart helps too: the pitched part (what repeats every period) and 
 ## When writing music
 
 - **Bowed strings take a bow stroke per note.** For a slur, use another track with `"solo": 1` and put only the slurred notes there.
-- **Winds are solo instruments**; overlapping notes are slurred. A track of horn or trombone chords needs `"instrument_params": {"solo": 0}`.
+- **Winds are solo instruments**; overlapping notes are slurred. Harmonicas are not: end each note where the next begins, with a small gap where the breath turns. A track of horn or trombone chords needs `"instrument_params": {"solo": 0}`.
 - **A slide (`slide`) exists only within a slur**; on a real violin it is a chosen expression, not every change of note.
 - **Trills and tremolo** go on the note (`"trill": 2`, `"tremolo": true`), or use the tremolo instrument.
 - **Swells on a long note**: automate the `dynamics` parameter; the timbre follows.

@@ -138,6 +138,7 @@ def build(vcsl, sfzdir, name):
 #   - GESTURE：同一件乐器的另一个 SFZ，采样名后加 `_tremolo` / `_vibrato` 一起放进去，muser 只量这个动作，不当音色。
 # 名字: dict(fam, sfz, mode=modal|held, en, zh, opts=[], gestures={sfz: 动作})
 VS = "Idiophones/Struck Idiophones/"; VP = "Idiophones/Plucked Idiophones/"; FA = "Aerophones/Free Aerophones/"; EB = "Aerophones/Edge-blown Aerophones/"; RA = "Aerophones/Reed Aerophones/"
+REEDS = ["--poly"]   # 口琴：一个音一片簧，换音不会滑（当独奏管乐连起来像电子琴）
 MORE = {
     "kalimba-kenya": dict(fam="pluck", sfz=VP + "Kalimba, Kenya", en="Kalimba (Kenya)", zh="卡林巴（肯尼亚）"),
     "kalimba-tanzania": dict(fam="pluck", sfz=VP + "Kalimba, Tanzania", en="Kalimba (Tanzania)", zh="卡林巴（坦桑尼亚）"),
@@ -168,17 +169,17 @@ MORE = {
     "timpani": dict(fam="strike", sfz="Membranophones/Struck Membranophones/Timpani 1 - Hit", en="Timpani (set 1), single hits", zh="定音鼓（一）"),
     "timpani-2": dict(fam="strike", sfz="Membranophones/Struck Membranophones/Timpani 2 - Scale", en="Timpani (set 2), single hits", zh="定音鼓（二）"),
     # 吹的：独奏（重叠的音连起来）；跳音 = 长音的音色 + 短音量出来的"一下"（base 是它的长音那一件，先做）
-    "harmonica": dict(fam="blow", mode="held", sfz=[(FA + "Harmonica-Hohner-Special20-C - Soft", 0, 63), (FA + "Harmonica-Hohner-Special20-C - Normal", 64, 127)],
+    "harmonica": dict(fam="blow", mode="held", opts=REEDS, sfz=[(FA + "Harmonica-Hohner-Special20-C - Soft", 0, 63), (FA + "Harmonica-Hohner-Special20-C - Normal", 64, 127)],
                       en="Diatonic harmonica in C (Hohner Special 20)", zh="十孔口琴（C 调，Hohner Special 20）",
                       layers_note="The library's Soft and Normal samples are two articulations; here they are the two velocity layers of one instrument (Soft below velocity 64, Normal above), each at the level the library plays it."),
-    "harmonica-vib": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Special20-C - Vib", en="Diatonic harmonica in C (Hohner Special 20), with vibrato", zh="十孔口琴（C 调，带颤音）"),
-    "harmonica-f": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Special20-F - Normal", en="Diatonic harmonica in F (Hohner Special 20)", zh="十孔口琴（F 调）"),
-    "harmonica-f-vib": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Special20-F - Vib", en="Diatonic harmonica in F (Hohner Special 20), with vibrato", zh="十孔口琴（F 调，带颤音）"),
-    "harmonica-f-handvib": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Special20-F - HandVib", en="Diatonic harmonica in F (Hohner Special 20), hand vibrato (the cupped hands opening and closing)", zh="十孔口琴（F 调，手颤音）"),
-    "harmonica-f-staccato": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Special20-F - Normal", strokes=FA + "Harmonica-Hohner-Special20-F - Stac", base="harmonica-f",
+    "harmonica-vib": dict(fam="blow", mode="held", opts=REEDS, sfz=FA + "Harmonica-Hohner-Special20-C - Vib", en="Diatonic harmonica in C (Hohner Special 20), with vibrato", zh="十孔口琴（C 调，带颤音）"),
+    "harmonica-f": dict(fam="blow", mode="held", opts=REEDS, sfz=FA + "Harmonica-Hohner-Special20-F - Normal", en="Diatonic harmonica in F (Hohner Special 20)", zh="十孔口琴（F 调）"),
+    "harmonica-f-vib": dict(fam="blow", mode="held", opts=REEDS, sfz=FA + "Harmonica-Hohner-Special20-F - Vib", en="Diatonic harmonica in F (Hohner Special 20), with vibrato", zh="十孔口琴（F 调，带颤音）"),
+    "harmonica-f-handvib": dict(fam="blow", mode="held", opts=REEDS, sfz=FA + "Harmonica-Hohner-Special20-F - HandVib", en="Diatonic harmonica in F (Hohner Special 20), hand vibrato (the cupped hands opening and closing)", zh="十孔口琴（F 调，手颤音）"),
+    "harmonica-f-staccato": dict(fam="blow", mode="held", opts=REEDS, sfz=FA + "Harmonica-Hohner-Special20-F - Normal", strokes=FA + "Harmonica-Hohner-Special20-F - Stac", base="harmonica-f",
                                  en="Diatonic harmonica in F (Hohner Special 20), staccato", zh="十孔口琴（F 调，断音）"),
-    "chromatic-harmonica": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Super64 - Normal", en="Chromatic harmonica (Hohner Super 64)", zh="半音阶口琴（Hohner Super 64）"),
-    "chromatic-harmonica-vib": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Super64 - Vib", en="Chromatic harmonica (Hohner Super 64), with vibrato", zh="半音阶口琴（带颤音）"),
+    "chromatic-harmonica": dict(fam="blow", mode="held", opts=REEDS, sfz=FA + "Harmonica-Hohner-Super64 - Normal", en="Chromatic harmonica (Hohner Super 64)", zh="半音阶口琴（Hohner Super 64）"),
+    "chromatic-harmonica-vib": dict(fam="blow", mode="held", opts=REEDS, sfz=FA + "Harmonica-Hohner-Super64 - Vib", en="Chromatic harmonica (Hohner Super 64), with vibrato", zh="半音阶口琴（带颤音）"),
     "ocarina": dict(fam="blow", mode="held", sfz=EB + "Ocarina, Typical - Sus", en="Ocarina", zh="陶笛"),
     "ocarina-vib": dict(fam="blow", mode="held", sfz=EB + "Ocarina, Typical - SusVib", en="Ocarina, with vibrato", zh="陶笛（带气颤）"),
     "ocarina-small": dict(fam="blow", mode="held", sfz=EB + "Ocarina, Small - Sustain", en="Small ocarina", zh="小陶笛"),
@@ -206,8 +207,8 @@ MORE = {
     "wine-glasses": dict(fam="bow", mode="held", sfz="Idiophones/Friction Idiophones/Wine Glasses - Slow", opts=["--poly"], en="Wine glasses, rubbed (slow circles)", zh="摩擦酒杯（慢转）", note=" Four glasses: the notes between and around them are the nearest glass's, retuned. The release samples (the ring after the finger lifts) are not used."),
     "wine-glasses-fast": dict(fam="bow", mode="held", sfz="Idiophones/Friction Idiophones/Wine Glasses - Fast", opts=["--poly"], en="Wine glasses, rubbed (fast circles)", zh="摩擦酒杯（快转）", note=" Four glasses: the notes between and around them are the nearest glass's, retuned. The release samples (the ring after the finger lifts) are not used."),
     "renaissance-organ-4-8": dict(fam="blow", mode="held", sfz=EB + "Renaissance Organ - 4'+8'", opts=["--poly"], en="Renaissance organ, 8' and 4' stops", zh="文艺复兴管风琴（8 尺加 4 尺）"),
-    "harmonica-f-accented": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Special20-F - Normal", strokes=FA + "Harmonica-Hohner-Special20-F - Accented", base="harmonica-f", en="Diatonic harmonica in F (Hohner Special 20), accented", zh="十孔口琴（F 调，重音）"),
-    "chromatic-harmonica-accented": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Super64 - Normal", strokes=FA + "Harmonica-Hohner-Super64 - Accented", base="chromatic-harmonica", en="Chromatic harmonica (Hohner Super 64), accented", zh="半音阶口琴（重音）"),
+    "harmonica-f-accented": dict(fam="blow", mode="held", opts=REEDS, sfz=FA + "Harmonica-Hohner-Special20-F - Normal", strokes=FA + "Harmonica-Hohner-Special20-F - Accented", base="harmonica-f", en="Diatonic harmonica in F (Hohner Special 20), accented", zh="十孔口琴（F 调，重音）"),
+    "chromatic-harmonica-accented": dict(fam="blow", mode="held", opts=REEDS, sfz=FA + "Harmonica-Hohner-Super64 - Normal", strokes=FA + "Harmonica-Hohner-Super64 - Accented", base="chromatic-harmonica", en="Chromatic harmonica (Hohner Super 64), accented", zh="半音阶口琴（重音）"),
     "soprano-recorder-staccato": dict(fam="blow", mode="held", sfz=REC + "Baroque Soprano Recorder - Sustain", strokes=REC + "Baroque Soprano Recorder - Staccato", base="soprano-recorder", opts=["--glide", "0.005"], en="Soprano recorder (baroque), staccato", zh="高音竖笛（巴洛克，吐音）"),
     "alto-recorder-staccato": dict(fam="blow", mode="held", sfz=REC + "Baroque Alto Recorder - Sustain", strokes=REC + "Baroque Alto Recorder - Staccato", base="alto-recorder", opts=["--glide", "0.005"], en="Alto recorder (baroque), staccato", zh="中音竖笛（巴洛克，吐音）"),
     "tenor-recorder-staccato": dict(fam="blow", mode="held", sfz=REC + "Baroque Tenor Recorder - Sustain", strokes=REC + "Baroque Tenor Recorder - Staccato", base="tenor-recorder", opts=["--glide", "0.005"], en="Tenor recorder (baroque), staccato", zh="次中音竖笛（巴洛克，吐音）"),
@@ -316,7 +317,7 @@ def build_more(vcsl, sfzdir, name):
             t["level_db"] = round(t["level_db"] + up, 1); json.dump(t, open(out, "w"), ensure_ascii=False, separators=(",", ":"))
             lnote = " Level: raised by %.1f dB above muser's usual calibration, so that the middle of the range (the median sampled note), not the loud top, is at the reference level; the notes keep their relative levels (the lowest is %.0f dB below the highest, as the library plays them)." % (up, lv.max() - lv.min())
     if held:
-        how = "every note is one short stroke (%.0f ms, then it dies away) whatever its written length" % (t["stroke_s"] * 1000) if t.get("stroke_s") else "plays several notes at once" if "--poly" in opts else "a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords)"
+        how = "every note is one short stroke (%.0f ms, then it dies away) whatever its written length" % (t["stroke_s"] * 1000) if t.get("stroke_s") else "plays several notes at once, every note on its own reed: overlapping notes sound together and never slide into each other" if "harmonica" in name else "plays several notes at once" if "--poly" in opts else "a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords)"
         vib = "" if t.get("stroke_s") else (" Vibrato as measured in the samples by default (%g cents, %g Hz): change it with `vibrato_depth`." % (t["vibrato_cents"], t["vibrato_hz"])) if t.get("vibrato_cents") else " Plays straight by default (`vibrato_depth` adds vibrato)."
         desc = "%s: %s, %d sampled pitches (%s); %s.%s" % (spec["en"], "staccato" if t.get("stroke_s") else "sustained notes", len(ps), rng, how, vib)
     else: desc = "%s: %d recordings, %d pitches (%s), %s.%s" % (spec["en"], n, len(ps), rng, "%d velocity layers" % len(vels) if len(vels) > 1 else "one velocity layer", rnote)

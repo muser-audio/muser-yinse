@@ -108,7 +108,7 @@ muser yinse compare my-sax.yinse.json ~/recordings/my-sax
 | Option | What for | Example |
 |---|---|---|
 | (default) | A solo wind: one note at a time, overlapping notes are slurred (no new attack) | flute, saxophone, trumpet |
-| `--poly` | Every note is attacked anew, overlapping notes sound together | organ; **solo bowed strings** (a bow stroke per note) |
+| `--poly` | Every note is attacked anew, overlapping notes sound together | organ, harmonica; **solo bowed strings** (a bow stroke per note) |
 | `--ensemble 4` | The recordings are a section in unison: every note is played by four voices slightly apart in pitch (as far as measured) | violin section |
 | `--strokes <dir>` | Spiccato, staccato: the timbre still comes from the long notes; the attack, the length of a stroke and its decay come from the short recordings in this folder; every note of the instrument is one stroke | `violins-spiccato` |
 | `--tremolo` | The recordings are tremolo (the bow going back and forth): strokes per second, how deep and how uneven are measured; every note is played that way | `violin-tremolo` |
