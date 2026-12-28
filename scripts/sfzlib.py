@@ -327,7 +327,7 @@ LIBS = {
         en="Electric guitar played with an EBow (a PRS Tremonti): endless sustain, slides with glide", zh="用 EBow 拉长音的电吉他（PRS Tremonti）：音不断，能用滑音",
         title="EBowGuitar (Freesound pack 2744)", url="https://freesound.org/people/symfonysid/packs/2744/", author="symfonysid (Freesound)", license="CC0-1.0",
         note=" Fifteen held notes, 11-19 s each, A4-C6 (A#4 not recorded). The files named C4-G#4 and C5 sound an octave above their names (the EBow drove the string in its second harmonic; the fundamental is 80 dB down), so they are on the keys they sound. An EBow keeps a string vibrating with a magnet: no attack, like a bowed string; with `--glide` it stands in for a slide guitar's sustained lines."),
-    "melodica": dict(fam="blow", owner="fese", dir="freesound", sfz="melodica.sfz", base="", mode="held", opts=["--glide", "0.03"],
+    "melodica": dict(fam="blow", owner="fese", dir="freesound", sfz="melodica.sfz", base="", mode="held", opts=["--poly"],
         en="Melodica (a Hohner)", zh="口风琴（Hohner）",
         title="melodica (Freesound pack 1425)", url="https://freesound.org/people/fese/packs/1425/", author="fese (Freesound)", license="CC-BY-4.0",
         note=" Four notes per octave C4-C6 (C E G Bb), one dynamic; the rest muser's. The file names are an octave below the sound and use the German b (B flat). Credit: \"Melodica by fese (freesound.org), CC BY 4.0\"."),

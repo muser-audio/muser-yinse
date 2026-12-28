@@ -114,7 +114,7 @@
       "owner": "fese",
       "name": "melodica",
       "zh": "口风琴（Hohner）",
-      "description": "Melodica (a Hohner): sustained notes, 9 sampled pitches (C4-C6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "description": "Melodica (a Hohner): sustained notes, 9 sampled pitches (C4-C6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
       "license": "CC-BY-4.0",
       "range": [
         60,
@@ -2284,7 +2284,7 @@
       "owner": "vcsl",
       "name": "bowed-psaltery",
       "zh": "弓拉索尔特里琴（长弓）",
-      "description": "Bowed psaltery, long bows: sustained notes, 11 sampled pitches (A#4-F#6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "description": "Bowed psaltery, long bows: sustained notes, 11 sampled pitches (A#4-F#6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
       "license": "CC0-1.0",
       "range": [
         70,

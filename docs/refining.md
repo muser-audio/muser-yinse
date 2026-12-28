@@ -83,7 +83,7 @@ The VSCO table (in `scripts/vsco.py`):
 | In the library | Extraction | The instrument |
 |---|---|---|
 | Sustained winds (Sus, Vib, NV) | `--held` | solo, overlapping notes slurred; the measured vibrato is the default |
-| Organ, harmonica | `--held --poly` | plays chords; a reed or pipe per note, so notes never slide into each other |
+| Organ, harmonica, melodica | `--held --poly` | plays chords; a reed or pipe per note, so notes never slide into each other |
 | Sustained solo strings | `--held --poly` | **a bow stroke per note**. Strings joined into one line with only the pitch moving sound like a synthesizer |
 | Sustained string sections | `--held --ensemble 4` | four voices per note, about 10 cents apart |
 | Spiccato | `--held <long notes> --strokes <spiccato>` | every note is one stroke. Spiccato is not "struck and left to ring": extracted as a struck instrument it sounds plucked |
