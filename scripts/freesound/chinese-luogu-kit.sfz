@@ -1,0 +1,135 @@
+// muser-yinse: Chinese folk percussion (luogu, not Peking opera), assembled from Freesound recordings; several pieces borrowed by resampling (see the notes in scripts/sfzlib.py).
+// 36 dagu_center 大鼓 鼓心
+<group> key=36
+<region> lovel=1 hivel=80 sample=luogu/dagu/856550__Chinese Bass Drum Dagu - Center Stroke on Drumhead - Soft.wav
+<region> lovel=81 hivel=127 sample=luogu/dagu/856549__Chinese Bass Drum Dagu - Center Stroke on Drumhead - Loud.wav
+// 37 dagu_rim_both 大鼓 双侧鼓边
+<group> key=37
+<region> lovel=1 hivel=80 sample=luogu/dagu/856560__Chinese Bass Drum Dagu - Rim Shot from Both Sides - Soft.wav
+<region> lovel=81 hivel=127 sample=luogu/dagu/856559__Chinese Bass Drum Dagu - Rim Shot from Both Sides - Loud.wav
+// 38 dagu_edge 大鼓 鼓皮边
+<group> key=38
+<region> lovel=1 hivel=80 sample=luogu/dagu/856552__Chinese Bass Drum Dagu - Edge Stroke on Drumhead - Soft.wav
+<region> lovel=81 hivel=127 sample=luogu/dagu/856551__Chinese Bass Drum Dagu - Edge Stroke on Drumhead - Loud.wav
+// 39 dagu_rim_left 大鼓 左鼓边
+<group> key=39 amp_veltrack=0
+<region> lovel=1 hivel=127 sample=luogu/dagu/856558__Chinese Bass Drum Dagu - Rim Shot from the Left.wav
+// 40 dagu_rim_right 大鼓 右鼓边
+<group> key=40 amp_veltrack=0
+<region> lovel=1 hivel=127 sample=luogu/dagu/856557__Chinese Bass Drum Dagu - Rim Shot from the Right.wav
+// 41 shigu 南狮鼓
+<group> key=41 amp_veltrack=75
+<region> lovel=1 hivel=30 sample=luogu/lion/878069__Perc_Large Drum_South Lion Dance Drum 1_Vel 1.wav
+<region> lovel=31 hivel=60 sample=luogu/lion/878070__Perc_Large Drum_South Lion Dance Drum 1_Vel 2.wav
+<region> lovel=61 hivel=90 sample=luogu/lion/878071__Perc_Large Drum_South Lion Dance Drum 1_Vel 3.wav
+<region> lovel=91 hivel=110 sample=luogu/lion/878072__Perc_Large Drum_South Lion Dance Drum 1_Vel 4.wav
+<region> lovel=111 hivel=127 sample=luogu/lion/878073__Perc_Large Drum_South Lion Dance Drum 1_Vel 5.wav
+// 43 tanggu 堂鼓 (lion drum +7)
+<group> key=43 amp_veltrack=75
+<region> lovel=1 hivel=30 sample=luogu/cut/tanggu_v1.wav
+<region> lovel=31 hivel=60 sample=luogu/cut/tanggu_v2.wav
+<region> lovel=61 hivel=90 sample=luogu/cut/tanggu_v3.wav
+<region> lovel=91 hivel=110 sample=luogu/cut/tanggu_v4.wav
+<region> lovel=111 hivel=127 sample=luogu/cut/tanggu_v5.wav
+// 45 paigu_1 排鼓 (dagu edge)
+<group> key=45
+<region> lovel=1 hivel=80 sample=luogu/cut/paigu1_soft.wav
+<region> lovel=81 hivel=127 sample=luogu/cut/paigu1_loud.wav
+// 47 paigu_2 排鼓 (dagu edge)
+<group> key=47
+<region> lovel=1 hivel=80 sample=luogu/cut/paigu2_soft.wav
+<region> lovel=81 hivel=127 sample=luogu/cut/paigu2_loud.wav
+// 48 paigu_3 排鼓 (dagu edge)
+<group> key=48
+<region> lovel=1 hivel=80 sample=luogu/cut/paigu3_soft.wav
+<region> lovel=81 hivel=127 sample=luogu/cut/paigu3_loud.wav
+// 50 paigu_4 排鼓 (dagu edge)
+<group> key=50
+<region> lovel=1 hivel=80 sample=luogu/cut/paigu4_soft.wav
+<region> lovel=81 hivel=127 sample=luogu/cut/paigu4_loud.wav
+// 52 paigu_5 排鼓 (dagu edge)
+<group> key=52
+<region> lovel=1 hivel=80 sample=luogu/cut/paigu5_soft.wav
+<region> lovel=81 hivel=127 sample=luogu/cut/paigu5_loud.wav
+// 49 dacha 大镲 (marching hand cymbals)
+<group> key=49 amp_veltrack=0 volume=9
+<region> lovel=1 hivel=40 sample=luogu/cymbal/490139__Marching_Hand_Cymbal_Pair_Volume_03.wav
+<region> lovel=41 hivel=80 sample=luogu/cymbal/490141__Marching_Hand_Cymbal_Pair_Volume_07.wav
+<region> lovel=81 hivel=110 sample=luogu/cymbal/490152__Marching_Hand_Cymbal_Pair_Volume_13.wav
+<region> lovel=111 hivel=127 sample=luogu/cymbal/490163__Marching_Hand_Cymbal_Pair_Volume_24.wav
+// 51 xiaocha 小镲 (the same, +7)
+<group> key=51 amp_veltrack=0 volume=9
+<region> lovel=1 hivel=40 sample=luogu/cut/xiaocha_v1.wav
+<region> lovel=41 hivel=80 sample=luogu/cut/xiaocha_v2.wav
+<region> lovel=81 hivel=110 sample=luogu/cut/xiaocha_v3.wav
+<region> lovel=111 hivel=127 sample=luogu/cut/xiaocha_v4.wav
+// 53 daluo 大锣
+<group> key=53 amp_veltrack=0 volume=6
+<region> lovel=1 hivel=40 sample=luogu/gong/257130__Gong - percussion 12.wav
+<region> lovel=41 hivel=80 sample=luogu/gong/257127__Gong - percussion 13.wav
+<region> lovel=81 hivel=110 sample=luogu/gong/257186__Gong - percussion 01.wav
+<region> lovel=111 hivel=127 sample=luogu/gong/257137__Gong - percussion 14.wav
+// 55 chaoluo 抄锣 (tam-tam)
+<group> key=55 amp_veltrack=0
+<region> lovel=1 hivel=30 sample=tamtam/413624__Orchestral_Concert_TamTam_Gong_01.wav
+<region> lovel=31 hivel=60 sample=tamtam/413616__Orchestral_Concert_TamTam_Gong_04.wav
+<region> lovel=61 hivel=90 sample=tamtam/413620__Orchestral_Concert_TamTam_Gong_08.wav
+<region> lovel=91 hivel=110 sample=tamtam/413622__Orchestral_Concert_TamTam_Gong_12.wav
+<region> lovel=111 hivel=127 sample=tamtam/413612__Orchestral_Concert_TamTam_Gong_14.wav
+// 57 xiaoluo 小锣
+<group> key=57 amp_veltrack=0 volume=6
+<region> lovel=1 hivel=40 sample=luogu/gong/257163__Gong - percussion 06.wav
+<region> lovel=41 hivel=80 sample=luogu/gong/257167__Gong - percussion 05.wav
+<region> lovel=81 hivel=110 sample=luogu/gong/257169__Gong - percussion 07.wav
+<region> lovel=111 hivel=127 sample=luogu/gong/257171__Gong - percussion 09.wav
+// 60 muyu_1 木鱼
+<group> key=60 volume=6
+<region> lovel=1 hivel=80 sample=luogu/cut/blocks_sticks_1.wav
+<region> lovel=81 hivel=127 sample=luogu/cut/blocks_mallet_1.wav
+// 61 muyu_2 木鱼
+<group> key=61 volume=6
+<region> lovel=1 hivel=80 sample=luogu/cut/blocks_sticks_2.wav
+<region> lovel=81 hivel=127 sample=luogu/cut/blocks_mallet_2.wav
+// 62 muyu_3 木鱼
+<group> key=62 volume=6
+<region> lovel=1 hivel=80 sample=luogu/cut/blocks_sticks_3.wav
+<region> lovel=81 hivel=127 sample=luogu/cut/blocks_mallet_3.wav
+// 63 muyu_4 木鱼
+<group> key=63 volume=6
+<region> lovel=1 hivel=80 sample=luogu/cut/blocks_sticks_4.wav
+<region> lovel=81 hivel=127 sample=luogu/cut/blocks_mallet_4.wav
+// 64 muyu_5 木鱼
+<group> key=64 volume=6
+<region> lovel=1 hivel=80 sample=luogu/cut/blocks_sticks_5.wav
+<region> lovel=81 hivel=127 sample=luogu/cut/blocks_mallet_5.wav
+// 65 da_muyu 大木鱼
+<group> key=65 amp_veltrack=0 volume=3
+<region> lovel=1 hivel=50 sample=luogu/cut/mokugyo_soft.wav
+<region> lovel=51 hivel=95 sample=luogu/cut/mokugyo_mid.wav
+<region> lovel=96 hivel=127 sample=luogu/cut/mokugyo_hard.wav
+// 67 bangzi 梆子 (woodblock)
+<group> key=67 amp_veltrack=0 volume=3
+<region> lovel=1 hivel=50 sample=luogu/woodblock/692828__Woodblock-soft.wav
+<region> lovel=51 hivel=95 sample=luogu/woodblock/692819__Woodblock-med.wav
+<region> lovel=96 hivel=127 sample=luogu/woodblock/692818__Woodblock-hard.wav
+// 72 yunluo_1 云锣
+<group> key=72 amp_veltrack=0 volume=6
+<region> lovel=1 hivel=127 sample=luogu/cut/yunluo1.wav
+// 74 yunluo_2 云锣
+<group> key=74 amp_veltrack=0 volume=6
+<region> lovel=1 hivel=127 sample=luogu/cut/yunluo2.wav
+// 76 yunluo_3 云锣
+<group> key=76 amp_veltrack=0 volume=6
+<region> lovel=1 hivel=127 sample=luogu/cut/yunluo3.wav
+// 79 yunluo_4 云锣
+<group> key=79 amp_veltrack=0 volume=6
+<region> lovel=1 hivel=127 sample=luogu/cut/yunluo4.wav
+// 81 yunluo_5 云锣
+<group> key=81 amp_veltrack=0 volume=6
+<region> lovel=1 hivel=127 sample=luogu/cut/yunluo5.wav
+// 84 yunluo_6 云锣
+<group> key=84 amp_veltrack=0 volume=6
+<region> lovel=1 hivel=127 sample=luogu/cut/yunluo6.wav
+// 86 yunluo_7 云锣
+<group> key=86 amp_veltrack=0 volume=6
+<region> lovel=1 hivel=127 sample=luogu/cut/yunluo7.wav

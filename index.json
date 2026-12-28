@@ -2262,6 +2262,24 @@
       "kb": 135
     },
     {
+      "spec": "yinse:bow/symfonysid/ebow-guitar",
+      "owner": "symfonysid",
+      "name": "ebow-guitar",
+      "zh": "用 EBow 拉长音的电吉他（PRS Tremonti）：音不断，能用滑音",
+      "description": "Electric guitar played with an EBow (a PRS Tremonti): endless sustain, slides with glide: sustained notes, 15 sampled pitches (A4-C6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        69,
+        84
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 28
+    },
+    {
       "spec": "yinse:bow/vcsl/bowed-psaltery",
       "owner": "vcsl",
       "name": "bowed-psaltery",
@@ -3665,6 +3683,117 @@
       "kb": 1100
     },
     {
+      "spec": "yinse:kit/freepats/jaw-harp",
+      "owner": "freepats",
+      "name": "jaw-harp",
+      "zh": "口弦（萨哈林岛尼夫赫人的）：同一个音上的短促弹法",
+      "description": "Jaw harp (Nivkh, Sakhalin): short twangs on one drone: 19 pieces, one stroke per key, on the library's own keys (36-58). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        58
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "twang_1",
+          "twang 1"
+        ],
+        [
+          37,
+          "twang_2",
+          "twang 2"
+        ],
+        [
+          38,
+          "twang_3",
+          "twang 3"
+        ],
+        [
+          39,
+          "twang_4",
+          "twang 4"
+        ],
+        [
+          40,
+          "twang_5",
+          "twang 5"
+        ],
+        [
+          41,
+          "twang_6",
+          "twang 6"
+        ],
+        [
+          42,
+          "twang_7",
+          "twang 7"
+        ],
+        [
+          43,
+          "twang_8",
+          "twang 8"
+        ],
+        [
+          44,
+          "twang_9",
+          "twang 9"
+        ],
+        [
+          46,
+          "twang_11",
+          "twang 11"
+        ],
+        [
+          47,
+          "twang_12",
+          "twang 12"
+        ],
+        [
+          48,
+          "twang_13",
+          "twang 13"
+        ],
+        [
+          49,
+          "twang_14",
+          "twang 14"
+        ],
+        [
+          50,
+          "twang_15",
+          "twang 15"
+        ],
+        [
+          51,
+          "twang_16",
+          "twang 16"
+        ],
+        [
+          53,
+          "twang_18",
+          "twang 18"
+        ],
+        [
+          54,
+          "twang_19",
+          "twang 19"
+        ],
+        [
+          56,
+          "twang_21",
+          "twang 21"
+        ],
+        [
+          58,
+          "twang_23",
+          "twang 23"
+        ]
+      ],
+      "kb": 43
+    },
+    {
       "spec": "yinse:kit/freepats/world-percussion",
       "owner": "freepats",
       "name": "world-percussion",
@@ -3769,6 +3898,177 @@
         ]
       ],
       "kb": 40
+    },
+    {
+      "spec": "yinse:kit/freesound/chinese-luogu",
+      "owner": "freesound",
+      "name": "chinese-luogu",
+      "zh": "中国锣鼓（民间，不是京剧）：大鼓、南狮鼓、堂鼓、排鼓、大镲、小镲、大锣、抄锣、小锣、木鱼、梆子、云锣",
+      "description": "Chinese folk percussion (luogu, not Peking opera): big drum, lion-dance drum, tanggu, paigu, cymbals, gongs, wood blocks, bangzi, yunluo: 31 pieces, one stroke per key, on the library's own keys (36-86). The key table is in the README beside this file.",
+      "license": "CC-BY-4.0",
+      "range": [
+        36,
+        86
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "dagu_center",
+          "大鼓（鼓心）"
+        ],
+        [
+          37,
+          "dagu_rim_both",
+          "大鼓（双侧鼓边）"
+        ],
+        [
+          38,
+          "dagu_edge",
+          "大鼓（鼓皮边）"
+        ],
+        [
+          39,
+          "dagu_rim_left",
+          "大鼓（左鼓边）"
+        ],
+        [
+          40,
+          "dagu_rim_right",
+          "大鼓（右鼓边）"
+        ],
+        [
+          41,
+          "shigu",
+          "南狮鼓"
+        ],
+        [
+          43,
+          "tanggu",
+          "堂鼓"
+        ],
+        [
+          45,
+          "paigu_1",
+          "排鼓 1（最低）"
+        ],
+        [
+          47,
+          "paigu_2",
+          "排鼓 2"
+        ],
+        [
+          48,
+          "paigu_3",
+          "排鼓 3"
+        ],
+        [
+          49,
+          "dacha",
+          "大镲"
+        ],
+        [
+          50,
+          "paigu_4",
+          "排鼓 4"
+        ],
+        [
+          51,
+          "xiaocha",
+          "小镲"
+        ],
+        [
+          52,
+          "paigu_5",
+          "排鼓 5（最高）"
+        ],
+        [
+          53,
+          "daluo",
+          "大锣"
+        ],
+        [
+          55,
+          "chaoluo",
+          "抄锣（大抄锣）"
+        ],
+        [
+          57,
+          "xiaoluo",
+          "小锣"
+        ],
+        [
+          60,
+          "muyu_1",
+          "木鱼 1（最低）"
+        ],
+        [
+          61,
+          "muyu_2",
+          "木鱼 2"
+        ],
+        [
+          62,
+          "muyu_3",
+          "木鱼 3"
+        ],
+        [
+          63,
+          "muyu_4",
+          "木鱼 4"
+        ],
+        [
+          64,
+          "muyu_5",
+          "木鱼 5（最高）"
+        ],
+        [
+          65,
+          "da_muyu",
+          "大木鱼"
+        ],
+        [
+          67,
+          "bangzi",
+          "梆子"
+        ],
+        [
+          72,
+          "yunluo_1",
+          "云锣 1"
+        ],
+        [
+          74,
+          "yunluo_2",
+          "云锣 2"
+        ],
+        [
+          76,
+          "yunluo_3",
+          "云锣 3"
+        ],
+        [
+          79,
+          "yunluo_4",
+          "云锣 4"
+        ],
+        [
+          81,
+          "yunluo_5",
+          "云锣 5"
+        ],
+        [
+          84,
+          "yunluo_6",
+          "云锣 6"
+        ],
+        [
+          86,
+          "yunluo_7",
+          "云锣 7"
+        ]
+      ],
+      "kb": 602
     },
     {
       "spec": "yinse:kit/freesound/samba",

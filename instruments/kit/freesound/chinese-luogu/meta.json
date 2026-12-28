@@ -1,0 +1,22 @@
+{
+  "name": "chinese-luogu",
+  "owner": "freesound",
+  "zh": "中国锣鼓（民间，不是京剧）：大鼓、南狮鼓、堂鼓、排鼓、大镲、小镲、大锣、抄锣、小锣、木鱼、梆子、云锣",
+  "family": "kit",
+  "description": "Chinese folk percussion (luogu, not Peking opera): big drum, lion-dance drum, tanggu, paigu, cymbals, gongs, wood blocks, bangzi, yunluo: 31 pieces, one stroke per key, on the library's own keys (36-86). The key table is in the README beside this file.",
+  "source": {
+    "title": "Freesound recordings, assembled for muser-yinse (2026-12-28)",
+    "url": "https://freesound.org",
+    "author": "Freesound users sazanami12 (big drum, wood blocks), CAT-FOX_ALEX (lion-dance drum), Jagadamba (gongs), pjcohen (cymbals, tam-tam), George_Papargyris (mokugyo), hollandm (woodblock)",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.10.2",
+    "date": "2026-12-28",
+    "recordings": 72,
+    "compare_db": 2.56,
+    "kit_version": 2,
+    "command": "python3 scripts/sfzlib.py chinese-luogu  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (chinese-luogu-kit.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. Keys: big drum 36-40, lion-dance drum 41, tanggu 43, paigu 45-52 (the white and black keys between, five drums), cymbals 49 and 51, gongs 53-57, wood blocks 60-64, big wood fish 65, bangzi 67, yunluo 72-86 (a pentatonic scale). Cymbals, tam-tam and wood blocks are measured band by band (shimmer, kit version 2). Velocity layers: lion-dance drum and tanggu 5, cymbals, big and small gong 4, tam-tam 5, big drum, paigu and wood blocks 2 (soft and loud; the wood blocks played with Chinese drumsticks, then with hard wooden mallets), big wood fish and bangzi 3, the rest 1. Recorded: big drum (huapengu, Taipei) and the five wood blocks (carbon-fibre temple blocks), sazanami12 856549-856560, 863783-863784 (CC0); lion-dance drum (named by the uploader with an AI tool, recorded at Yulin Normal University, Guangxi), CAT-FOX_ALEX 878069-878073 (CC0); big gong (Gong 01, 12, 13, 14) and small gong (Gong 05, 06, 07, 09), Jagadamba 257127 257130 257137 257186 257163 257167 257169 257171 (CC BY 4.0; a studio collection of gongs of various sizes, which kind of gong it is is not said); tam-tam as the big chau gong, pjcohen 413624 413616 413620 413622 413612 (CC BY 4.0); big wood fish, three strokes cut from George_Papargyris 837177 (CC BY 4.0); bangzi, hollandm's woodblock 692828 692819 692818 (CC0). Borrowed, since no single strokes of them were found under a free licence: big cymbals (dacha) are a pair of marching hand cymbals, pjcohen 490139 490141 490152 490163 (CC BY 4.0); small cymbals (xiaocha) the same strokes resampled 7 semitones up; tanggu the lion-dance drum 7 semitones up; the five paigu the big drum's edge stroke 5, 8, 10, 12 and 15 semitones up; the yunluo small gong 07 resampled up 0, 2, 4, 7, 9, 12 and 14 semitones (resampling shortens the sound with the pitch, like a tape played fast). Credit: \"Chinese percussion from Freesound: Jagadamba, pjcohen, George_Papargyris (CC BY 4.0); sazanami12, CAT-FOX_ALEX, hollandm (CC0)\"."
+  }
+}

@@ -1,0 +1,17 @@
+// muser-yinse: EBow on a PRS Tremonti (symfonysid, Freesound pack 2744, CC0), by scripts/freesound.py (map): key = measured pitch. The files named C4-G#4 and C5 sound an octave above their names (the fundamental is 80 dB below the octave: the EBow drives the string in its second harmonic), so they sit on C5-G#5 and C6.
+<group> lovel=1 hivel=127
+<region> key=69 tune=9 sample=ebow-symfonysid/43461__EBow_Guitar_A4_RS.wav
+<region> key=71 tune=8 sample=ebow-symfonysid/43463__EBow_Guitar_B4_RS.wav
+<region> key=72 tune=-3 sample=ebow-symfonysid/43466__EBow_Guitar_C4_RS.wav
+<region> key=73 tune=3 sample=ebow-symfonysid/43465__EBow_Guitar_C#4_RS.wav
+<region> key=74 tune=5 sample=ebow-symfonysid/43469__EBow_Guitar_D4_RS.wav
+<region> key=75 tune=7 sample=ebow-symfonysid/43468__EBow_Guitar_D#4_RS.wav
+<region> key=76 tune=5 sample=ebow-symfonysid/43470__EBow_Guitar_E4_RS.wav
+<region> key=77 tune=5 sample=ebow-symfonysid/43472__EBow_Guitar_F4_RS.wav
+<region> key=78 tune=3 sample=ebow-symfonysid/43471__EBow_Guitar_F#4_RS.wav
+<region> key=79 tune=9 sample=ebow-symfonysid/43474__EBow_Guitar_G4_RS.wav
+<region> key=80 tune=5 sample=ebow-symfonysid/43473__EBow_Guitar_G#4_RS.wav
+<region> key=81 tune=-11 sample=ebow-symfonysid/43462__EBow_Guitar_A5_RS.wav
+<region> key=82 tune=-11 sample=ebow-symfonysid/43460__EBow_Guitar_A#5_RS.wav
+<region> key=83 tune=-10 sample=ebow-symfonysid/43464__EBow_Guitar_B5_RS.wav
+<region> key=84 tune=-10 sample=ebow-symfonysid/43467__EBow_Guitar_C5_RS.wav

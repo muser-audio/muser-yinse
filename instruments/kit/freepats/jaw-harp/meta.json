@@ -1,0 +1,22 @@
+{
+  "name": "jaw-harp",
+  "owner": "freepats",
+  "zh": "口弦（萨哈林岛尼夫赫人的）：同一个音上的短促弹法",
+  "family": "kit",
+  "description": "Jaw harp (Nivkh, Sakhalin): short twangs on one drone: 19 pieces, one stroke per key, on the library's own keys (36-58). The key table is in the README beside this file.",
+  "source": {
+    "title": "Jaw Harp (FreePats, SFZ 2020-06-06)",
+    "url": "https://freepats.zenvoid.org/Ethnic/jaw-harp.html",
+    "author": "Eugene Vlaskin, played by Michail Chayka; FreePats project",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.10.0-dev",
+    "date": "2026-12-19",
+    "recordings": 19,
+    "compare_db": 3.3,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py jaw-harp  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (JawHarp-20200606.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. A jaw harp sounds one pitch; the player changes the overtones with the mouth. The library puts 48 different strokes (short twangs and longer phrases with changing vowels, recorded in Nekrasovka, Sakhalin, 2017) on keys 36-83. Only the short twangs (0.1-0.6 s, keys 36-58) are here, as a kit on the library's keys (twang 1 is key 36): the longer phrases on 59-83 change their vowel as they go, which this model cannot follow (8-15 dB apart), and so do the twangs on 45, 52, 55 and 57 (7-8 dB). Recorded with school equipment and cleaned in Audacity (the library says the quality is 'not very good but good enough')."
+  }
+}

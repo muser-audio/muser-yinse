@@ -1,0 +1,22 @@
+{
+  "name": "ebow-guitar",
+  "owner": "symfonysid",
+  "zh": "用 EBow 拉长音的电吉他（PRS Tremonti）：音不断，能用滑音",
+  "family": "bow",
+  "description": "Electric guitar played with an EBow (a PRS Tremonti): endless sustain, slides with glide: sustained notes, 15 sampled pitches (A4-C6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "EBowGuitar (Freesound pack 2744)",
+    "url": "https://freesound.org/people/symfonysid/packs/2744/",
+    "author": "symfonysid (Freesound)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.10.0-dev",
+    "date": "2026-12-19",
+    "recordings": 30,
+    "compare_db": 1.88,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py ebow-guitar  # muser yinse extract --held --glide 0.06",
+    "notes": "Keys and levels follow the library's SFZ (ebow-guitar.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. 30 samples carry a `tune` correction in the SFZ; it is applied. Fifteen held notes, 11-19 s each, A4-C6 (A#4 not recorded). The files named C4-G#4 and C5 sound an octave above their names (the EBow drove the string in its second harmonic; the fundamental is 80 dB down), so they are on the keys they sound. An EBow keeps a string vibrating with a magnet: no attack, like a bowed string; with `--glide` it stands in for a slide guitar's sustained lines."
+  }
+}

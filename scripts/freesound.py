@@ -12,7 +12,8 @@
 只收 CC0 和 CC BY 的声音（CC BY-NC 等不收）。文件名 = "<声音 id>__<Freesound 上的名字>"，SFZ 里就这样引用；每个目录的 sounds.json 是声音的元数据（作者、许可证、描述）。
 
 SFZ（scripts/freesound/*.sfz）是这里写的映射：键 = 量出来的音高（map 命令），tune = 拉到这个键差的音分；
-CUTS 是从一段长录音里切出来的单下（森巴的坦博林、苏尔多、奎卡，卡农琴的每个音）：起点、长度（秒，48 kHz 单声道），末尾 10 ms 淡出。"""
+CUTS 是从一段长录音里切出来的单下（森巴的坦博林、苏尔多、奎卡，卡农琴的每个音）：起点、长度（秒，48 kHz 单声道），末尾 10 ms 淡出；
+第五项是移调的半音数（锣鼓里没有录音的堂鼓、排鼓、小镲、云锣，用别的鼓、镲、锣移调借来）。"""
 import base64, hashlib, json, os, re, secrets, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 import numpy as np
 
@@ -38,6 +39,18 @@ KANUN = [(8.20, 1.54), (9.74, 2.09), (11.83, 2.12), (13.95, 2.05), (16.00, 1.82)
          (49.97, 3.99), (53.96, 2.34), (56.30, 3.54), (59.84, 3.79), (63.63, 2.86), (66.49, 4.0), (71.11, 4.0), (75.91, 4.0), (81.03, 4.0),
          (86.00, 4.0), (90.78, 4.0), (95.50, 4.0), (100.36, 4.0), (105.29, 4.0), (109.41, 4.0), (114.17, 4.0), (119.08, 3.591)]
 CUTS.update({"kanun/cut/kanun_t%06.2f.wav" % t: (211133, "kanun", t, n) for t, n in KANUN})
+
+# 中国锣鼓（kit/freesound/chinese-luogu）：木鱼一条里敲五个、大木鱼一条里敲七下，切开；没录到的乐器移调借来
+LUOGU = {"blocks_sticks_%d" % (i + 1): (863783, "luogu/blocks", t, n) for i, (t, n) in enumerate([(0.225, 1.41), (1.655, 1.37), (3.045, 1.31), (4.375, 1.28), (5.680, 1.32)])}
+LUOGU.update({"blocks_mallet_%d" % (i + 1): (863784, "luogu/blocks", t, n) for i, (t, n) in enumerate([(0.235, 1.15), (1.405, 1.14), (2.570, 1.16), (3.755, 1.20), (4.980, 2.0)])})
+LUOGU.update({"mokugyo_%s" % v: (837177, "luogu/mokugyo", t, n) for v, t, n in [("soft", 1.830, 0.30), ("mid", 0.890, 0.32), ("hard", 0.510, 0.37)]})
+LUOGU.update({"tanggu_v%d" % (i + 1): (sid, "luogu/lion", 0, n, 7) for i, (sid, n) in enumerate([(878069, 4.96), (878070, 4.85), (878071, 3.91), (878072, 4.77), (878073, 5.52)])})
+for j, st in enumerate([5, 8, 10, 12, 15]):                                     # 排鼓五只：大鼓鼓皮边那一下移上去
+    LUOGU.update({"paigu%d_%s" % (j + 1, v): (sid, "luogu/dagu", 0, 3.75, st) for v, sid in [("soft", 856552), ("loud", 856551)]})
+LUOGU.update({"xiaocha_v%d" % (i + 1): (sid, "luogu/cymbal", 0, n, 7) for i, (sid, n) in enumerate([(490139, 7.88), (490141, 8.33), (490152, 8.95), (490163, 11.02)])})
+for j, st in enumerate([0, 2, 4, 7, 9, 12, 14]):                                # 云锣七面：小锣（第 7 下）按五声音阶移
+    LUOGU["yunluo%d" % (j + 1)] = (257169, "luogu/gong", 0, 4.67, st)
+CUTS.update({"luogu/cut/%s.wav" % k: v for k, v in LUOGU.items()})
 
 
 def creds():
@@ -117,9 +130,14 @@ def load(p):
     return np.frombuffer(raw, np.float32).astype(float)
 
 
-def cut(out, src, start, length):
+def cut(out, src, start, length, semis=0):
+    """切一段；semis 不是 0 的：再重采样移调（像磁带快放 / 慢放，长度跟着变），借来当另一只乐器用。"""
     from scipy.io import wavfile
-    y = load(src); a = int(round(start * 48000)); x = y[a:a + int(round(length * 48000))].copy(); x[-480:] *= np.linspace(1, 0, 480)
+    y = load(src); a = int(round(start * 48000)); x = y[a:a + int(round(length * 48000))].copy()
+    if semis:
+        from scipy.signal import resample
+        x = resample(x, int(round(len(x) / 2 ** (semis / 12))))
+    x[-480:] *= np.linspace(1, 0, 480)
     os.makedirs(os.path.dirname(out), exist_ok=True); wavfile.write(out, 48000, x.astype(np.float32))
 
 
@@ -130,9 +148,9 @@ def setup():
         for m in re.finditer(r"sample=(.+?)/(\d+)__", open(sfz).read()):
             get(int(m[2]), m[1])
         shutil.copy(sfz, os.path.join(DEST, f))
-    for out, (sid, sub, start, length) in CUTS.items():
+    for out, (sid, sub, start, length, *semis) in CUTS.items():
         p = os.path.join(DEST, out)
-        if not os.path.exists(p): cut(p, get(sid, sub), start, length); print("cut", out)
+        if not os.path.exists(p): cut(p, get(sid, sub), start, length, *semis); print("cut", out)
 
 
 # ---- map：按量出的音高写 SFZ ----

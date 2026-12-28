@@ -62,6 +62,11 @@
 - [x] 塔布拉 `kit/mmiron/tabla`（mmiron 8162，CC0，15 种击法，2.98 dB；ke 只有 40 ms，换成 ke_3）· 卡农琴 `pluck/barisbozkurt/kanun`（211133，CC0，一段半音阶切成 35 个音，F3-D#6，2.28 dB）
 - [-] 坦普拉 tanpura：Freesound 上只有整段持续音（drone）和处理过的录音，没有单根弦的音，不做 · 乌德琴 oud（hammondman CC0）：其实只有 3 个音，不做
 - [-] 鲁特琴 lute、雅乐的筚篥 / 龙笛、滑棒吉他、恰朗戈、里克手鼓 riq：没找到能收的单音采样（riq 的替代：FreePats World Percussion 的铃鼓、darbuka，CC0）
+  - 2026-12-19 在 Freesound（登录后）又查了一遍：滑棒吉他只有乐句、lo-fi 磁带乐句（jordanielmills 10899）和滑弦的噪声（svurucu 29986 等），没有成套的单音；
+    dobro / 共鸣吉他、恰朗戈（Bmangelo 只有即兴）、鲁特琴（演奏片段）、乌德琴（tarane468 是 VST，xserra 是演奏）都没有单音；
+    科拉琴：dobroide 的是乐队片段，nome_diva 585284（CC0，100 秒独奏）切出来音重叠，干净的只有 5 下，不收。riq 没有结果。
+  - [x] 滑棒吉他的替代：`bow/symfonysid/ebow-guitar`（Freesound symfonysid 2744，CC0，EBow 拉的电吉他 15 个长音，A4-C6，1.88 dB；加 glide 就是滑棒吉他那种长音；
+    文件名 C4-G#4、C5 的实际高八度，按实际音高放）
 - [-] 科拉琴 kora：只有 [SP-Kora](https://github.com/NeoSoundFonts/SP-Kora)（CC0）的 4 个音高（F#2-C#3），撑不起 21 根弦的音域，不做
 - [~] 雅乐的笙 shō：用库里的 `blow/commons/soprano-sheng`（E3-B6，能弹和弦）顶替可以：同是自由簧、竹管，shō 的音域 A4-F#6 在里面；合竹（aitake）就是 5-6 个音的和弦。差别：shō 声音更柔、几乎没有起音，换和弦时音一个个挪过去（te-utsuri）——在 muser 里 `attack` 调到 3-5、和弦里的音错开几十毫秒进出
 - [-] 图瓦呼麦：做不成单音采样（一个人同时唱基音和泛音旋律），不做
@@ -80,6 +85,18 @@
     urbansmash/urbanPan 有 double second F3-C6 的 80 个 wav，但仓库**没有许可证**（不是"版权不明的老音源"那一类，是别人 App 里的素材），不收。
   - Wikimedia Commons：Category:Steelpans 下没有音频（只有照片）；musical-artifacts.com 拒绝访问（403），没查成。
   - 现在库里最低的还是 `strike/sccollins/steel-pan`（double second F#3-B5，许可没写）。要低音钢鼓只能等有人录（或去找愿意以 CC0 / CC BY 给录音的钢鼓乐队）。
+
+### 中国锣鼓（民间，不是京剧；2026-12-28 提的）
+
+做成一套 `kit/freesound/chinese-luogu`（31 件，2.56 dB；镲、抄锣、木鱼按频带量，套件格式第 2 版，要 muser 0.10.2）。Freesound 上逐下录的只有这几样：
+
+- [x] 大鼓：sazanami12 的花盆鼓（CC0，台北录音），鼓心、鼓皮边、双侧鼓边各轻 / 重，左、右鼓边各一下
+- [x] 南狮鼓：CAT-FOX_ALEX（CC0，5 层力度）。乐器名是上传的人用豆包 AI 认的，要听一下是不是
+- [x] 木鱼：sazanami12 的五个碳纤木鱼（CC0），中式鼓棒、硬木槌各敲一遍，切开当两层；大木鱼：George_Papargyris 837177（CC BY 4.0，日式木鱼，切三下）
+- [x] 大锣、小锣：Jagadamba 的一套锣（CC BY 4.0，录音棚），哪种锣没写；音高不滑，不像京锣。他那些 `_02`/`_03`/`_04` 是放慢 2.5 倍的同一下，不是力度层
+- [x] 抄锣：pjcohen 的 tam-tam（CC BY 4.0）
+- [~] 借的（没找到逐下的录音）：大镲 = pjcohen 的军乐对镲（CC BY 4.0）；小镲 = 同一批移高 7 个半音；堂鼓 = 南狮鼓移高 7 个半音；排鼓 = 大鼓鼓皮边移高 5 / 8 / 10 / 12 / 15 个半音；云锣 = 小锣按五声音阶移；梆子 = hollandm 的木鱼块（CC0）。有了真的录音就换
+- 没收：ajaysm 的京剧打击乐数据集（CC BY 4.0，板鼓 / 大锣 / 铙钹 / 小锣各 50-65 下，录音棚），但都是从演奏里切的，尾音截短了（铙钹在 -20 到 -40 dB 就断了）；Logicogonist "China Yunnan"、garogourou Cymbgong（加了效果）；kevp888、d33ko、Glen_Hoban（NC）；舞狮现场、xserra（整段演奏）
 
 ## 已经收了的其他来源
 
@@ -121,7 +138,7 @@ Freesound 的下载要登录：2026-12-18 用 OAuth2 登录好了，下载、切
 - [x] 电立式贝斯（拨、弓）· [sfzinstruments/karoryfer.ergo](https://github.com/sfzinstruments/karoryfer.ergo) · CC0 · pluck / bow （ergo 6.49 dB、ergo-pizz 5.20 dB：音高对、长时间的频谱差 1 dB 内，分数为什么高还没查出来）
 - [ ] 西非鼓 djembe / dunun · Hydrogen circAfrique v4 · CC BY-SA 3.0 · kit
 - [x] 加纳 bobobo 鼓 · [sfzinstruments/karoryfer.gogodze-phu-vol-i](https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i) · CC0 · kit （bobobo 9 种；同一个库里的卡洪鼓也做了：cajon，只用电容话筒那一路，手指滚奏没做）
-- [x] 敲水杯、老钢琴（honky-tonk）、尤克里里、世界打击乐、陶笛、Kawai 立式钢琴 · FreePats（CC0）；口弦还没做
+- [x] 敲水杯、老钢琴（honky-tonk）、尤克里里、世界打击乐、陶笛、Kawai 立式钢琴、口弦 · FreePats（CC0）（口弦 `kit/freepats/jaw-harp`：19 种短促弹法，3.30 dB；带元音变化的长乐句 8-15 dB，不收）
 - [x] 人声"啊"· [sfzinstruments/legato_vocal_tutorial](https://github.com/sfzinstruments/legato_vocal_tutorial) · CC0 · blow （voice-a：文件名和键都比实际高八度，按谐波放回 C2-A#3，8.05→2.81 dB）
 - [x] 身体打击乐、巨型踩镲 · sfzinstruments/body_percussion、Karoryfer.TheHatWithThePhat · CC0 · kit （body-percussion 26 种；hat-with-the-phat 4.47 dB）
 - [x] 2026-12-18 又转了一批和库里重复、但质量好的（scripts/sfzlib.py）：钢琴 osiris 2.78、headroom 3.27、splendid-grand 2.74、kamoe-upright 2.66、upright-piano-kw 2.66；

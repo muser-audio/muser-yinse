@@ -11,7 +11,7 @@
   - 敲、拨的 ampeg_release 不超过 2 秒就 `--release` 它；
   - `shift`：SFZ 把采样放在比实际低几个八度的键上（靠它自己的"八度"控制器挪回来）时，这里放回实际的音高（量谐波定的，不信文件名），写在 meta 里；
   - CC 条件按默认值判断（<control> 的 set_ccN，没写的是 0）；`cc`：替库定几个 CC 的默认值（选话筒之类）；
-  - 套件（KITS）：`auto` 自动取键和名字；`cc_defaults` CC 条件按默认值判断而不是一律不要；`mics_on` 把当门用的话筒音量 CC 全开；`hdcc` 门照 set_hdccN 的默认值开关（DRSKit：串音默认关着，用 `mics_on` 会把它们全打开）；`pans` 照库里的声像摆各路单声道的话筒；`switches` 只要键位开关默认的那种打法；`hat_chokes` 合上的踩镲掐断每一个开着的；
+  - 套件（KITS）：`auto` 自动取键和名字；`cc_defaults` CC 条件按默认值判断而不是一律不要；`mics_on` 把当门用的话筒音量 CC 全开；`hdcc` 门照 set_hdccN 的默认值开关（DRSKit：串音默认关着，用 `mics_on` 会把它们全打开）；`pans` 照库里的声像摆各路单声道的话筒；`switches` 只要键位开关默认的那种打法；`hat_chokes` 合上的踩镲掐断每一个开着的；`shimmer` {键: True/False} 这件按不按频带量（不看名字）；
     `mix` 同一下的几路话筒加在一起；`aria_labels` 用 master_label / group_label 当名字；`strip` 名字里去掉的部分（正则）；`rename` {键: 名字}。
 Freesound 的录音（scripts 外的 local/fs.py 下载、local/fs_sfz.py 按量出的音高写成 SFZ，放在 $SAMPLES/freesound 下）也走这里，每条的 url 是 Freesound 的页面。"""
 import datetime, json, os, re, shutil, subprocess, sys, tempfile, warnings
@@ -323,6 +323,10 @@ LIBS = {
         en="Kanun (qanun, Turkish plucked zither)", zh="卡农琴（kanun / qanun，土耳其拨弦齐特琴）",
         title="kanun_moderate_Chromatic_moreIsolated (Freesound 211133)", url="https://freesound.org/s/211133/", author="Barış Bozkurt (barisbozkurt, Freesound)", license="CC0-1.0",
         note=" Every semitone F3-D#6, one take each, cut from one recording of the whole chromatic range played note by note (onset to the next note, at most 4 s). The kanun's mandal (microtonal levers) are not recorded: makam intervals need pitch bend. The recording is MP3 (lossy)."),
+    "ebow-guitar": dict(fam="bow", owner="symfonysid", dir="freesound", sfz="ebow-guitar.sfz", base="", mode="held", opts=["--glide", "0.06"],
+        en="Electric guitar played with an EBow (a PRS Tremonti): endless sustain, slides with glide", zh="用 EBow 拉长音的电吉他（PRS Tremonti）：音不断，能用滑音",
+        title="EBowGuitar (Freesound pack 2744)", url="https://freesound.org/people/symfonysid/packs/2744/", author="symfonysid (Freesound)", license="CC0-1.0",
+        note=" Fifteen held notes, 11-19 s each, A4-C6 (A#4 not recorded). The files named C4-G#4 and C5 sound an octave above their names (the EBow drove the string in its second harmonic; the fundamental is 80 dB down), so they are on the keys they sound. An EBow keeps a string vibrating with a magnet: no attack, like a bowed string; with `--glide` it stands in for a slide guitar's sustained lines."),
     "melodica": dict(fam="blow", owner="fese", dir="freesound", sfz="melodica.sfz", base="", mode="held", opts=["--glide", "0.03"],
         en="Melodica (a Hohner)", zh="口风琴（Hohner）",
         title="melodica (Freesound pack 1425)", url="https://freesound.org/people/fese/packs/1425/", author="fese (Freesound)", license="CC-BY-4.0",
@@ -728,6 +732,27 @@ KITS = {
              "pandeiro 31331 31332 31333 (CWBudde, CC BY 4.0), 182565 182566 182567 182569 182570 (Paulo_Gonçalves, CC BY 4.0); tamborim 844754 (MeanRaccoon, CC0); "
              "surdo 36127 (plotzki, CC0); caixa 531784 531785 511274 (Sassaby, CC0); agogo 524019 524022 (BlueCircleSounds, CC0); chocalho 556069 556070 (CamTarn, CC0); cuica 21715 21722 (reinsamba, CC BY 4.0)."
              " Credit: \"Samba percussion from Freesound: CWBudde, Paulo_Gonçalves, reinsamba (CC BY 4.0); MeanRaccoon, plotzki, Sassaby, BlueCircleSounds, CamTarn (CC0)\"."),
+    "chinese-luogu": dict(owner="freesound", dir="freesound", sfz="chinese-luogu-kit.sfz", base="",
+        en="Chinese folk percussion (luogu, not Peking opera): big drum, lion-dance drum, tanggu, paigu, cymbals, gongs, wood blocks, bangzi, yunluo",
+        zh="中国锣鼓（民间，不是京剧）：大鼓、南狮鼓、堂鼓、排鼓、大镲、小镲、大锣、抄锣、小锣、木鱼、梆子、云锣",
+        title="Freesound recordings, assembled for muser-yinse (2026-12-28)", url="https://freesound.org",
+        author="Freesound users sazanami12 (big drum, wood blocks), CAT-FOX_ALEX (lion-dance drum), Jagadamba (gongs), pjcohen (cymbals, tam-tam), George_Papargyris (mokugyo), hollandm (woodblock)",
+        license="CC-BY-4.0", shimmer={49: True, 51: True, 55: True, 60: True, 61: True, 62: True, 63: True, 64: True},
+        pieces={36: ("dagu_center", "大鼓（鼓心）"), 37: ("dagu_rim_both", "大鼓（双侧鼓边）"), 38: ("dagu_edge", "大鼓（鼓皮边）"), 39: ("dagu_rim_left", "大鼓（左鼓边）"),
+                40: ("dagu_rim_right", "大鼓（右鼓边）"), 41: ("shigu", "南狮鼓"), 43: ("tanggu", "堂鼓"),
+                45: ("paigu_1", "排鼓 1（最低）"), 47: ("paigu_2", "排鼓 2"), 48: ("paigu_3", "排鼓 3"), 50: ("paigu_4", "排鼓 4"), 52: ("paigu_5", "排鼓 5（最高）"),
+                49: ("dacha", "大镲"), 51: ("xiaocha", "小镲"), 53: ("daluo", "大锣"), 55: ("chaoluo", "抄锣（大抄锣）"), 57: ("xiaoluo", "小锣"),
+                60: ("muyu_1", "木鱼 1（最低）"), 61: ("muyu_2", "木鱼 2"), 62: ("muyu_3", "木鱼 3"), 63: ("muyu_4", "木鱼 4"), 64: ("muyu_5", "木鱼 5（最高）"),
+                65: ("da_muyu", "大木鱼"), 67: ("bangzi", "梆子"),
+                72: ("yunluo_1", "云锣 1"), 74: ("yunluo_2", "云锣 2"), 76: ("yunluo_3", "云锣 3"), 79: ("yunluo_4", "云锣 4"), 81: ("yunluo_5", "云锣 5"), 84: ("yunluo_6", "云锣 6"), 86: ("yunluo_7", "云锣 7")},
+        note=" Keys: big drum 36-40, lion-dance drum 41, tanggu 43, paigu 45-52 (the white and black keys between, five drums), cymbals 49 and 51, gongs 53-57, wood blocks 60-64, big wood fish 65, bangzi 67, yunluo 72-86 (a pentatonic scale)."
+             " Cymbals, tam-tam and wood blocks are measured band by band (shimmer, kit version 2). Velocity layers: lion-dance drum and tanggu 5, cymbals, big and small gong 4, tam-tam 5, big drum, paigu and wood blocks 2 (soft and loud; the wood blocks played with Chinese drumsticks, then with hard wooden mallets), big wood fish and bangzi 3, the rest 1."
+             " Recorded: big drum (huapengu, Taipei) and the five wood blocks (carbon-fibre temple blocks), sazanami12 856549-856560, 863783-863784 (CC0); lion-dance drum (named by the uploader with an AI tool, recorded at Yulin Normal University, Guangxi), CAT-FOX_ALEX 878069-878073 (CC0);"
+             " big gong (Gong 01, 12, 13, 14) and small gong (Gong 05, 06, 07, 09), Jagadamba 257127 257130 257137 257186 257163 257167 257169 257171 (CC BY 4.0; a studio collection of gongs of various sizes, which kind of gong it is is not said);"
+             " tam-tam as the big chau gong, pjcohen 413624 413616 413620 413622 413612 (CC BY 4.0); big wood fish, three strokes cut from George_Papargyris 837177 (CC BY 4.0); bangzi, hollandm's woodblock 692828 692819 692818 (CC0)."
+             " Borrowed, since no single strokes of them were found under a free licence: big cymbals (dacha) are a pair of marching hand cymbals, pjcohen 490139 490141 490152 490163 (CC BY 4.0); small cymbals (xiaocha) the same strokes resampled 7 semitones up;"
+             " tanggu the lion-dance drum 7 semitones up; the five paigu the big drum's edge stroke 5, 8, 10, 12 and 15 semitones up; the yunluo small gong 07 resampled up 0, 2, 4, 7, 9, 12 and 14 semitones (resampling shortens the sound with the pitch, like a tape played fast)."
+             " Credit: \"Chinese percussion from Freesound: Jagadamba, pjcohen, George_Papargyris (CC BY 4.0); sazanami12, CAT-FOX_ALEX, hollandm (CC0)\"."),
     "bobobo": dict(owner="karoryfer", dir="karoryfer.gogodze-phu-vol-i", sfz="Programs/Bobobo.sfz", base="Programs",
                    en="Bobobo drums (five drums from Ghana)", zh="加纳 bobobo 鼓",
                    title="Gogodze Phu Vol I (SFZ, Bobobo.sfz, commit 7452f62)", url="https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i", **KAR,
@@ -758,6 +783,10 @@ KITS = {
                   author="S. Christian Collins (programming); samples by Subaqueous (Free Taiko Drum Rack) and Freesound contributors", license="CC-BY-SA-4.0",
                   rename={60: "Taiko 10 single", 65: "Taiko 10"}, pzh={"Taiko Crash": "太鼓（重击）", "Taiko Rims": "敲鼓边", "Taiko Sticks": "鼓槌互击"},
                   note=" Ten drums and their rims and sticks; the library puts each drum on a pair of keys (white and black) for rolls, here the white key only. The recordings carry their room."),
+    "jaw-harp": dict(owner="freepats", dir="JawHarp-SFZ-20200606", sfz="JawHarp-20200606.sfz", auto=True, keys=(36, 58), keep=lambda r, k: k not in (45, 52, 55, 57), rename={k: "twang %d" % (k - 35) for k in range(36, 59)},
+                     en="Jaw harp (Nivkh, Sakhalin): short twangs on one drone", zh="口弦（萨哈林岛尼夫赫人的）：同一个音上的短促弹法",
+                     title="Jaw Harp (FreePats, SFZ 2020-06-06)", url="https://freepats.zenvoid.org/Ethnic/jaw-harp.html", author="Eugene Vlaskin, played by Michail Chayka; FreePats project", **FP,
+                     note=" A jaw harp sounds one pitch; the player changes the overtones with the mouth. The library puts 48 different strokes (short twangs and longer phrases with changing vowels, recorded in Nekrasovka, Sakhalin, 2017) on keys 36-83. Only the short twangs (0.1-0.6 s, keys 36-58) are here, as a kit on the library's keys (twang 1 is key 36): the longer phrases on 59-83 change their vowel as they go, which this model cannot follow (8-15 dB apart), and so do the twangs on 45, 52, 55 and 57 (7-8 dB). Recorded with school equipment and cleaned in Audacity (the library says the quality is 'not very good but good enough')."),
     "world-percussion": dict(owner="freepats", dir="world-percussion", sfz="WorldPercussion 20200905.sfz", auto=True, keep=lambda r, k: k not in (60, 62, 63, 64, 65, 66),
                              en="World percussion: flamenco cajon, bongos, egg shaker, tambourine, castanets, maracas, darbuka", zh="世界打击乐：弗拉门戈卡洪、邦戈、蛋形沙锤、铃鼓、响板、沙锤、达布卡",
                              title="World Percussion (FreePats, SFZ 2020-09-05, commit e54eb29)", url="https://github.com/freepats/world-percussion", author="Xavimart, Gonzalo and Roberto; FreePats project", **FP,
@@ -887,6 +916,7 @@ def build_kit(name):
                 x[: len(y)] += y
             items.append((k, piece, at, x))
         pieces[piece] = dict(key=k, zh=zh)
+        if k in spec.get("shimmer", {}): pieces[piece]["shimmer"] = spec["shimmer"][k]   # 按频带量（镲、抄锣）：名字里没有 crash / china 的也要
     if spec.get("hat_chokes"):                                                # 合上的踩镲掐断所有开着的（不只是 46 键那一个）
         opened = [p["key"] for n, p in pieces.items() if "hat" in n and "open" in n]
         for n, p in pieces.items():
