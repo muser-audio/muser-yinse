@@ -17,6 +17,6 @@
     "compare_db": 1.46,
     "table_version": 2,
     "command": "python3 scripts/vcsl.py <VCSL> <SFZ> tx81z-piano  # muser yinse extract --release 0.1",
-    "notes": "Keys and levels follow the library's own SFZ (TX81Z - Piano 1.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (7.6 to 21.4 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. 1 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does."
+    "notes": "Keys and levels follow the library's own SFZ (TX81Z - Piano 1.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (7.6 to 21.4 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. 1 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does. The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }

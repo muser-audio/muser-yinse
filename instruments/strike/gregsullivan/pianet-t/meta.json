@@ -17,6 +17,6 @@
     "compare_db": 0.62,
     "table_version": 2,
     "command": "python3 scripts/sfzlib.py pianet-t  # muser yinse extract ",
-    "notes": "Keys and levels follow the library's SFZ (Pianet T.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 14 samples carry a `tune` correction in the SFZ; it is applied. The release samples (the reed damped) are not used."
+    "notes": "Keys and levels follow the library's SFZ (Pianet T.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 14 samples carry a `tune` correction in the SFZ; it is applied. The release samples (the reed damped) are not used. The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }

@@ -17,6 +17,6 @@
     "compare_db": 2.71,
     "table_version": 2,
     "command": "python3 scripts/gamelan.py kempul-slendro  # muser yinse extract",
-    "notes": "Pitch numbers (the gamelan's own names; ' an octave up, , an octave down) → keys, with how far the recording is from the key: 1, = C2 (-17 cents), 2, = D2 (-6 cents), 1 = C3 (-17 cents), 2 = D#3 (-49 cents), 3 = F3 (-25 cents), 5 = G3 (+4 cents), 6 = A3 (+27 cents). Measured from the recordings (the strongest partial within 1.5 semitones of the pitch the file name gives); the instrument plays them at that pitch. One take per note; the library's other takes and damped strokes are not used."
+    "notes": "Pitch numbers (the gamelan's own names; ' an octave up, , an octave down) → keys, with how far the recording is from the key: 1, = C2 (-17 cents), 2, = D2 (-6 cents), 1 = C3 (-17 cents), 2 = D#3 (-49 cents), 3 = F3 (-25 cents), 5 = G3 (+4 cents), 6 = A3 (+27 cents). Measured from the recordings (the strongest partial within 1.5 semitones of the pitch the file name gives); the instrument plays them at that pitch. One take per note; the library's other takes and damped strokes are not used. The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }

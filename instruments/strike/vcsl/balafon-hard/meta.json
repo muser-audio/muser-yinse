@@ -17,6 +17,6 @@
     "compare_db": 2.29,
     "table_version": 2,
     "command": "python3 scripts/vcsl.py <VCSL> <SFZ> balafon-hard  # muser yinse extract ",
-    "notes": "Keys and levels follow the library's own SFZ (Balafon - Hard Mallet.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (3.0 to 27.0 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. Tuning as the library plays it, not equal temperament: the strongest partial is -15 to +19 cents from the key's pitch."
+    "notes": "Keys and levels follow the library's own SFZ (Balafon - Hard Mallet.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (3.0 to 27.0 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. Tuning as the library plays it, not equal temperament: the strongest partial is -15 to +19 cents from the key's pitch. The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }

@@ -59,7 +59,7 @@
 
 5. **试听**：`MUSER_YINSE_PATH=<这个仓库>`，写一小段用它演奏；有原采样的话对着听（[怎么对着听](docs/refining.zh-CN.md#对着采样器的版本听)）。
 
-6. `python3 scripts/index.py` 检查每个 `meta.json`、重新生成 `index.json`，把新乐器加进 README 的表，提 pull request。
+6. 敲的、没有弦的（木条、钟、鼓、簧片）先跑 `python3 scripts/no_strings.py`。`python3 scripts/index.py` 检查每个 `meta.json`、重新生成 `index.json`，把新乐器加进 README 的表，提 pull request。
 
 ## 打击乐套件
 

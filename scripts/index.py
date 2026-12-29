@@ -7,6 +7,8 @@ import json
 import pathlib
 import sys
 
+from no_strings import stringless
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # strike / pluck：敲一下、拨一下自己衰减的（模态表）；kit：打击乐套件；blow / bow：拖长音的（吹的、拉的）。
 # synth：波表合成器的模式（那一套参数；它用的波表在 wavetables/ 里，另算一种东西）。
@@ -290,6 +292,8 @@ def main() -> int:
                 continue
             meta = json.loads(meta_file.read_text())
             t = json.loads(table.read_text())
+            if stringless(rel) and t.get("resonance"):
+                errors.append(f"{where}: it has no strings to ring along, but resonance is {t['resonance']}: run scripts/no_strings.py")
             if t.get("format") != FORMATS.get(family_dir.name):
                 errors.append(f"{where}: {table.name} is not a {FORMATS.get(family_dir.name)} file (struck and plucked instruments go in strike/ and pluck/, kits in kit/, held ones in blow/ and bow/)")
             lic = meta.get("source", {}).get("license")

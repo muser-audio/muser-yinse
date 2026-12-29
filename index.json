@@ -9205,7 +9205,7 @@
         83
       ],
       "articulations": [],
-      "kb": 54
+      "kb": 53
     },
     {
       "spec": "yinse:strike/cdm/bonang-barung-slendro",
@@ -9219,7 +9219,7 @@
         86
       ],
       "articulations": [],
-      "kb": 51
+      "kb": 50
     },
     {
       "spec": "yinse:strike/cdm/bonang-panerus-pelog",
@@ -9233,7 +9233,7 @@
         95
       ],
       "articulations": [],
-      "kb": 44
+      "kb": 42
     },
     {
       "spec": "yinse:strike/cdm/bonang-panerus-slendro",
@@ -9247,7 +9247,7 @@
         99
       ],
       "articulations": [],
-      "kb": 39
+      "kb": 37
     },
     {
       "spec": "yinse:strike/cdm/gambang-pelog",
@@ -9261,7 +9261,7 @@
         92
       ],
       "articulations": [],
-      "kb": 136
+      "kb": 132
     },
     {
       "spec": "yinse:strike/cdm/gambang-slendro",
@@ -9275,7 +9275,7 @@
         91
       ],
       "articulations": [],
-      "kb": 149
+      "kb": 145
     },
     {
       "spec": "yinse:strike/cdm/gender-barung-pelog",
@@ -9289,7 +9289,7 @@
         76
       ],
       "articulations": [],
-      "kb": 151
+      "kb": 150
     },
     {
       "spec": "yinse:strike/cdm/gender-barung-slendro",
@@ -9317,7 +9317,7 @@
         89
       ],
       "articulations": [],
-      "kb": 101
+      "kb": 98
     },
     {
       "spec": "yinse:strike/cdm/gender-panerus-slendro",
@@ -9331,7 +9331,7 @@
         89
       ],
       "articulations": [],
-      "kb": 94
+      "kb": 93
     },
     {
       "spec": "yinse:strike/cdm/kempul-pelog",
@@ -9345,7 +9345,7 @@
         59
       ],
       "articulations": [],
-      "kb": 48
+      "kb": 47
     },
     {
       "spec": "yinse:strike/cdm/kempul-slendro",
@@ -9373,7 +9373,7 @@
         73
       ],
       "articulations": [],
-      "kb": 38
+      "kb": 36
     },
     {
       "spec": "yinse:strike/cdm/kenong-slendro",
@@ -9387,7 +9387,7 @@
         74
       ],
       "articulations": [],
-      "kb": 36
+      "kb": 35
     },
     {
       "spec": "yinse:strike/cdm/saron-barung-pelog",
@@ -9401,7 +9401,7 @@
         83
       ],
       "articulations": [],
-      "kb": 41
+      "kb": 40
     },
     {
       "spec": "yinse:strike/cdm/saron-barung-slendro",
@@ -9443,7 +9443,7 @@
         72
       ],
       "articulations": [],
-      "kb": 76
+      "kb": 75
     },
     {
       "spec": "yinse:strike/cdm/saron-peking-pelog",
@@ -9457,7 +9457,7 @@
         95
       ],
       "articulations": [],
-      "kb": 25
+      "kb": 24
     },
     {
       "spec": "yinse:strike/cdm/saron-peking-slendro",
@@ -9471,7 +9471,7 @@
         96
       ],
       "articulations": [],
-      "kb": 29
+      "kb": 27
     },
     {
       "spec": "yinse:strike/drmarkreuter/toy-piano",
@@ -9485,7 +9485,7 @@
         77
       ],
       "articulations": [],
-      "kb": 140
+      "kb": 137
     },
     {
       "spec": "yinse:strike/folkman/music-box",
@@ -9513,7 +9513,7 @@
         74
       ],
       "articulations": [],
-      "kb": 48
+      "kb": 47
     },
     {
       "spec": "yinse:strike/freepats/honky-tonk-piano",
@@ -9555,7 +9555,7 @@
         89
       ],
       "articulations": [],
-      "kb": 51
+      "kb": 49
     },
     {
       "spec": "yinse:strike/grand-piano",
@@ -9596,7 +9596,7 @@
         88
       ],
       "articulations": [],
-      "kb": 128
+      "kb": 125
     },
     {
       "spec": "yinse:strike/gregsullivan/wurlitzer",
@@ -9610,7 +9610,7 @@
         92
       ],
       "articulations": [],
-      "kb": 284
+      "kb": 282
     },
     {
       "spec": "yinse:strike/jlearman/rhodes",
@@ -9624,7 +9624,7 @@
         96
       ],
       "articulations": [],
-      "kb": 358
+      "kb": 352
     },
     {
       "spec": "yinse:strike/jlearman/steel-drum",
@@ -9638,7 +9638,7 @@
         83
       ],
       "articulations": [],
-      "kb": 406
+      "kb": 396
     },
     {
       "spec": "yinse:strike/karoryfer/osiris-piano",
@@ -9680,7 +9680,7 @@
         91
       ],
       "articulations": [],
-      "kb": 157
+      "kb": 152
     },
     {
       "spec": "yinse:strike/sccollins/marimba-terkelsen",
@@ -9708,7 +9708,7 @@
         83
       ],
       "articulations": [],
-      "kb": 152
+      "kb": 151
     },
     {
       "spec": "yinse:strike/vcsl/balafon",
@@ -9750,7 +9750,7 @@
         89
       ],
       "articulations": [],
-      "kb": 50
+      "kb": 49
     },
     {
       "spec": "yinse:strike/vcsl/glockenspiel",
@@ -9764,7 +9764,7 @@
         96
       ],
       "articulations": [],
-      "kb": 66
+      "kb": 64
     },
     {
       "spec": "yinse:strike/vcsl/grand-piano-kawai",
@@ -9820,7 +9820,7 @@
         96
       ],
       "articulations": [],
-      "kb": 51
+      "kb": 49
     },
     {
       "spec": "yinse:strike/vcsl/marimba",
@@ -9834,7 +9834,7 @@
         96
       ],
       "articulations": [],
-      "kb": 73
+      "kb": 68
     },
     {
       "spec": "yinse:strike/vcsl/timpani",
@@ -9862,7 +9862,7 @@
         58
       ],
       "articulations": [],
-      "kb": 132
+      "kb": 131
     },
     {
       "spec": "yinse:strike/vcsl/tubular-bells",
@@ -9876,7 +9876,7 @@
         76
       ],
       "articulations": [],
-      "kb": 107
+      "kb": 105
     },
     {
       "spec": "yinse:strike/vcsl/tubular-bells-2",
@@ -9890,7 +9890,7 @@
         77
       ],
       "articulations": [],
-      "kb": 131
+      "kb": 130
     },
     {
       "spec": "yinse:strike/vcsl/tubular-bells-3",
@@ -9904,7 +9904,7 @@
         77
       ],
       "articulations": [],
-      "kb": 112
+      "kb": 111
     },
     {
       "spec": "yinse:strike/vcsl/tubular-glockenspiel",
@@ -9918,7 +9918,7 @@
         93
       ],
       "articulations": [],
-      "kb": 66
+      "kb": 63
     },
     {
       "spec": "yinse:strike/vcsl/tx81z-clavisynth",
@@ -9932,7 +9932,7 @@
         96
       ],
       "articulations": [],
-      "kb": 714
+      "kb": 712
     },
     {
       "spec": "yinse:strike/vcsl/tx81z-fm-piano",
@@ -9946,7 +9946,7 @@
         108
       ],
       "articulations": [],
-      "kb": 457
+      "kb": 454
     },
     {
       "spec": "yinse:strike/vcsl/tx81z-piano",
@@ -9960,7 +9960,7 @@
         108
       ],
       "articulations": [],
-      "kb": 465
+      "kb": 463
     },
     {
       "spec": "yinse:strike/vcsl/upright-piano-knight",
@@ -10002,7 +10002,7 @@
         88
       ],
       "articulations": [],
-      "kb": 56
+      "kb": 55
     },
     {
       "spec": "yinse:strike/vcsl/vibraphone-hard",
@@ -10030,7 +10030,7 @@
         96
       ],
       "articulations": [],
-      "kb": 41
+      "kb": 40
     },
     {
       "spec": "yinse:strike/vcsl/xylophone-hard",
@@ -10044,7 +10044,7 @@
         96
       ],
       "articulations": [],
-      "kb": 42
+      "kb": 41
     },
     {
       "spec": "yinse:strike/vcsl/xylophone-soft",
@@ -10058,7 +10058,7 @@
         96
       ],
       "articulations": [],
-      "kb": 35
+      "kb": 33
     },
     {
       "spec": "yinse:strike/vsco/glockenspiel",
@@ -10072,7 +10072,7 @@
         96
       ],
       "articulations": [],
-      "kb": 14
+      "kb": 13
     },
     {
       "spec": "yinse:strike/vsco/marimba",
@@ -10086,7 +10086,7 @@
         96
       ],
       "articulations": [],
-      "kb": 24
+      "kb": 22
     },
     {
       "spec": "yinse:strike/vsco/timpani",
@@ -10100,7 +10100,7 @@
         54
       ],
       "articulations": [],
-      "kb": 69
+      "kb": 68
     },
     {
       "spec": "yinse:strike/vsco/tubular-bells",
@@ -10128,7 +10128,7 @@
         96
       ],
       "articulations": [],
-      "kb": 22
+      "kb": 21
     },
     {
       "spec": "yinse:strike/washiyamagiken/kamoe-upright-piano",

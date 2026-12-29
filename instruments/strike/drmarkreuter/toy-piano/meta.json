@@ -17,6 +17,6 @@
     "compare_db": 2.81,
     "table_version": 2,
     "command": "python3 scripts/sfzlib.py toy-piano  # muser yinse extract --release 2",
-    "notes": "Keys and levels follow the library's SFZ (SFZ_toy piano.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every semitone C4-F5, one take each. The struck rods are inharmonic, so muser's harmonic partials only approximate them. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+    "notes": "Keys and levels follow the library's SFZ (SFZ_toy piano.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every semitone C4-F5, one take each. The struck rods are inharmonic, so muser's harmonic partials only approximate them. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt). The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }

@@ -17,6 +17,6 @@
     "compare_db": 1.87,
     "table_version": 2,
     "command": "python3 scripts/sfzlib.py rhodes  # muser yinse extract --release 0.2",
-    "notes": "Keys and levels follow the library's SFZ (jRhodes3d-st.sfz): the first round robin of every key and velocity layer; its `volume` (6.0 to 6.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Licence: the samples are CC BY 4.0 by the repository's LICENSE since 2026-11-22 (before, CC BY-NC; the sfzinstruments website still says NC). The credit the author asks for: \"jRhodes3d - github.com/sfzinstruments/jlearman.jRhodes3d\"."
+    "notes": "Keys and levels follow the library's SFZ (jRhodes3d-st.sfz): the first round robin of every key and velocity layer; its `volume` (6.0 to 6.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Licence: the samples are CC BY 4.0 by the repository's LICENSE since 2026-11-22 (before, CC BY-NC; the sfzinstruments website still says NC). The credit the author asks for: \"jRhodes3d - github.com/sfzinstruments/jlearman.jRhodes3d\". The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }

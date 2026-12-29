@@ -61,7 +61,7 @@ How to record and extract: [docs/extracting.md](docs/extracting.md). Making a wh
 5. **Audition**: with `MUSER_YINSE_PATH=<this repository>`, write a short piece with it; if you have the samples, listen against them
    ([how](docs/refining.md#listening-against-the-sampler)).
 
-6. `python3 scripts/index.py` checks every `meta.json` and rebuilds `index.json`; add the instrument to the README table and open a pull request.
+6. Struck, without strings (bars, bells, drums, tines): `python3 scripts/no_strings.py` first. `python3 scripts/index.py` checks every `meta.json` and rebuilds `index.json`; add the instrument to the README table and open a pull request.
 
 ## Percussion kits
 

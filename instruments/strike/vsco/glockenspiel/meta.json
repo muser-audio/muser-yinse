@@ -17,6 +17,6 @@
     "compare_db": 0.81,
     "table_version": 2,
     "command": "python3 scripts/vsco.py glockenspiel  # muser yinse extract",
-    "notes": "Levels are what the library plays at the middle of each velocity layer."
+    "notes": "Levels are what the library plays at the middle of each velocity layer. The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }

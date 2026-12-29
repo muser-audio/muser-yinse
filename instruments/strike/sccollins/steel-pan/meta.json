@@ -17,6 +17,6 @@
     "compare_db": 2.79,
     "table_version": 2,
     "command": "python3 scripts/sfzlib.py steel-pan  # muser yinse extract ",
-    "notes": "Keys and levels follow the library's SFZ (Steel Drum.sfz): the first round robin of every key and velocity layer; its `volume` (-6.0 to 23.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every third semitone or so (11 notes, F#3-B5), three dynamics; the rest muser's. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+    "notes": "Keys and levels follow the library's SFZ (Steel Drum.sfz): the first round robin of every key and velocity layer; its `volume` (-6.0 to 23.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every third semitone or so (11 notes, F#3-B5), three dynamics; the rest muser's. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt). The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }

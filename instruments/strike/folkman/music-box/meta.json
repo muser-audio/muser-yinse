@@ -17,6 +17,6 @@
     "compare_db": 4.41,
     "table_version": 2,
     "command": "python3 scripts/sfzlib.py music-box  # muser yinse extract ",
-    "notes": "Keys and levels follow the library's SFZ (musicbox-folkman.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 13 samples carry a `tune` correction in the SFZ; it is applied. Its sixteen teeth, D5-E7 in D major (D E F# G A B C#); the other keys are muser's. The file names count octaves of the comb from its lowest D."
+    "notes": "Keys and levels follow the library's SFZ (musicbox-folkman.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 13 samples carry a `tune` correction in the SFZ; it is applied. Its sixteen teeth, D5-E7 in D major (D E F# G A B C#); the other keys are muser's. The file names count octaves of the comb from its lowest D. The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }

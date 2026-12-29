@@ -17,6 +17,6 @@
     "compare_db": 3.93,
     "table_version": 2,
     "command": "python3 scripts/gamelan.py kenong-pelog  # muser yinse extract",
-    "notes": "Pitch numbers (the gamelan's own names; ' an octave up, , an octave down) → keys, with how far the recording is from the key: 2 = D#4 (-6 cents), 3 = E4 (+45 cents), 5 = G#4 (+47 cents), 6 = A4 (+42 cents), 7 = B4 (-1 cents), 1' = C#5 (+46 cents). Measured from the recordings (the strongest partial within 1.5 semitones of the pitch the file name gives); the instrument plays them at that pitch. One take per note; the library's other takes and damped strokes are not used. The kenong are the let-ring strokes (`s` in the library's names); the damped ones are not used."
+    "notes": "Pitch numbers (the gamelan's own names; ' an octave up, , an octave down) → keys, with how far the recording is from the key: 2 = D#4 (-6 cents), 3 = E4 (+45 cents), 5 = G#4 (+47 cents), 6 = A4 (+42 cents), 7 = B4 (-1 cents), 1' = C#5 (+46 cents). Measured from the recordings (the strongest partial within 1.5 semitones of the pitch the file name gives); the instrument plays them at that pitch. One take per note; the library's other takes and damped strokes are not used. The kenong are the let-ring strokes (`s` in the library's names); the damped ones are not used. The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }

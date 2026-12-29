@@ -17,6 +17,6 @@
     "compare_db": 1.67,
     "table_version": 2,
     "command": "python3 scripts/vcsl.py <VCSL> <SFZ> xylophone  # muser yinse extract ",
-    "notes": "Keys and levels follow the library's own SFZ (Xylophone - Medium Mallets.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-1.8 to 22.8 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. Laid out at written pitch, as the library maps it (and as these instruments are written): it sounds an octave above the key."
+    "notes": "Keys and levels follow the library's own SFZ (Xylophone - Medium Mallets.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-1.8 to 22.8 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. Laid out at written pitch, as the library maps it (and as these instruments are written): it sounds an octave above the key. The hum of the recording room far below the note, and the ringing of other strings the extractor assumes, are taken out (scripts/no_strings.py)."
   }
 }
