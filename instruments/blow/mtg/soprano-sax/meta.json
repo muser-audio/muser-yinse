@@ -3,7 +3,7 @@
   "owner": "mtg",
   "zh": "高音萨克斯",
   "family": "blow",
-  "description": "Soprano saxophone, sustained notes at two dynamics on every semitone (G#3-E6). A solo instrument: overlapping notes are slurred. Plays straight by default: add vibrato with `vibrato_depth`.",
+  "description": "Soprano saxophone, sustained notes at two dynamics on every semitone (G#3-E6). A solo instrument: overlapping notes are slurred. Voiced as a jazz player: bright and edgy when loud, breathy when soft, long notes start straight and grow a vibrato (30 cents, 5.5 Hz; early jazz: `vibrato_depth` 45-55; a classical straight tone: 0). Slur phrases by overlapping notes, and use `scoop` and `fall` on the notes that matter.",
   "source": {
     "title": "MTG Solo Saxophones (SFZ by kinwie; single notes from the MTG packs on Freesound)",
     "url": "https://github.com/sfzinstruments/MTG.SoloSax",
@@ -17,6 +17,6 @@
     "compare_db": 1.7,
     "table_version": 1,
     "command": "muser yinse extract --held <the first round-robin samples, level-matched> --vibrato 0,5,0.3",
-    "notes": "The library plays every dynamic layer equally loud (velocity only picks the sample), so the samples were level-matched first: every pitch equally loud within a layer, the layers 8 dB apart. Breath and key-click noises and the other round robins are not extracted."
+    "notes": "The library plays every dynamic layer equally loud (velocity only picks the sample), so the samples were level-matched first: every pitch equally loud within a layer, the layers 8 dB apart. Breath and key-click noises and the other round robins are not extracted. 2026-12-29 (scripts/sax.py): upper harmonics and breath raised to the levels measured in close-miked jazz solos, the room tail taken off the release, default vibrato, livelier pitch, and the breath of the attack measured from the MTG notes. `compare_db` is that of the extraction before this."
   }
 }
