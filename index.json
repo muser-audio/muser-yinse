@@ -354,7 +354,7 @@
       "owner": "mtg",
       "name": "alto-sax",
       "zh": "中音萨克斯",
-      "description": "Alto saxophone, sustained notes at two dynamics on every semitone (C#3-A5). A solo instrument: overlapping notes are slurred. Voiced as a jazz player: bright and edgy when loud, breathy when soft, long notes start straight and grow a vibrato (30 cents, 5.5 Hz; early jazz: `vibrato_depth` 45-55; a classical straight tone: 0). Slur phrases by overlapping notes, and use `scoop` and `fall` on the notes that matter.",
+      "description": "Alto saxophone, sustained notes at two dynamics on every semitone (C#3-A5). A solo instrument: overlapping notes are slurred. Voiced as a jazz player: bright and edgy when loud, long notes start straight and grow a vibrato (30 cents, 5.5 Hz; early jazz: `vibrato_depth` 45-55; a classical straight tone: 0). Slur phrases by overlapping notes, and use `scoop` and `fall` on the notes that matter.",
       "license": "CC-BY-4.0",
       "range": [
         49,
@@ -372,7 +372,7 @@
       "owner": "mtg",
       "name": "baritone-sax",
       "zh": "上低音萨克斯",
-      "description": "Baritone saxophone, sustained notes at three dynamics on every semitone (C2-A4). A solo instrument: overlapping notes are slurred. Voiced as a jazz player: bright and edgy when loud, breathy when soft, long notes start straight and grow a vibrato (30 cents, 5.5 Hz; early jazz: `vibrato_depth` 45-55; a classical straight tone: 0). Slur phrases by overlapping notes, and use `scoop` and `fall` on the notes that matter.",
+      "description": "Baritone saxophone, sustained notes at three dynamics on every semitone (C2-A4). A solo instrument: overlapping notes are slurred. Voiced as a jazz player: bright and edgy when loud, long notes start straight and grow a vibrato (30 cents, 5.5 Hz; early jazz: `vibrato_depth` 45-55; a classical straight tone: 0). Slur phrases by overlapping notes, and use `scoop` and `fall` on the notes that matter.",
       "license": "CC-BY-4.0",
       "range": [
         36,
@@ -391,7 +391,7 @@
       "owner": "mtg",
       "name": "soprano-sax",
       "zh": "高音萨克斯",
-      "description": "Soprano saxophone, sustained notes at two dynamics on every semitone (G#3-E6). A solo instrument: overlapping notes are slurred. Voiced as a jazz player: bright and edgy when loud, breathy when soft, long notes start straight and grow a vibrato (30 cents, 5.5 Hz; early jazz: `vibrato_depth` 45-55; a classical straight tone: 0). Slur phrases by overlapping notes, and use `scoop` and `fall` on the notes that matter.",
+      "description": "Soprano saxophone, sustained notes at two dynamics on every semitone (G#3-E6). A solo instrument: overlapping notes are slurred. Voiced as a jazz player: bright and edgy when loud, long notes start straight and grow a vibrato (30 cents, 5.5 Hz; early jazz: `vibrato_depth` 45-55; a classical straight tone: 0). Slur phrases by overlapping notes, and use `scoop` and `fall` on the notes that matter.",
       "license": "CC-BY-4.0",
       "range": [
         56,
@@ -402,14 +402,14 @@
         0.5,
         0.95
       ],
-      "kb": 83
+      "kb": 84
     },
     {
       "spec": "yinse:blow/mtg/tenor-sax",
       "owner": "mtg",
       "name": "tenor-sax",
       "zh": "次中音萨克斯",
-      "description": "Tenor saxophone, sustained notes at two dynamics on every semitone (G#2-E5). A solo instrument: overlapping notes are slurred. Voiced as a jazz player: bright and edgy when loud, breathy when soft, long notes start straight and grow a vibrato (30 cents, 5.5 Hz; early jazz: `vibrato_depth` 45-55; a classical straight tone: 0). Slur phrases by overlapping notes, and use `scoop` and `fall` on the notes that matter.",
+      "description": "Tenor saxophone, sustained notes at two dynamics on every semitone (G#2-E5). A solo instrument: overlapping notes are slurred. Voiced as a jazz player: bright and edgy when loud, long notes start straight and grow a vibrato (30 cents, 5.5 Hz; early jazz: `vibrato_depth` 45-55; a classical straight tone: 0). Slur phrases by overlapping notes, and use `scoop` and `fall` on the notes that matter.",
       "license": "CC-BY-4.0",
       "range": [
         44,
