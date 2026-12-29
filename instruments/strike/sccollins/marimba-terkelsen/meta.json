@@ -17,6 +17,6 @@
     "compare_db": 2.0,
     "table_version": 2,
     "command": "python3 scripts/sfzlib.py marimba-terkelsen  # muser yinse extract ",
-    "notes": "Keys and levels follow the library's SFZ (Terkelsen's Marimba.sfz): the first round robin of every key and velocity layer; its `volume` (-2.0 to 10.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The SFZ maps the samples 2 octaves below the pitch they sound (its octave control moves them back); here they are at the pitch they sound, measured from their harmonics (the SFZ puts the low C on key 24; it sounds C3). Every third semitone or so C3-C7, three dynamics. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+    "notes": "Keys and levels follow the library's SFZ (Terkelsen's Marimba.sfz): the first round robin of every key and velocity layer; its `volume` (-2.0 to 10.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The SFZ maps the samples 2 octaves below the pitch they sound (its octave control moves them back); here they are at the pitch they sound, measured from their harmonics (the SFZ puts the low C on key 24; it sounds C3). The hum of the recording room below the note, and the ringing of other strings the extractor assumes, are taken out. Every third semitone or so C3-C7, three dynamics. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
   }
 }

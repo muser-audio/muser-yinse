@@ -169,7 +169,7 @@ LIBS = {
         title="Terkelsen.Mandolin (SFZ conversion of a GigaSampler library, commit e16c316)", url="https://github.com/sfzinstruments/Terkelsen.Mandolin",
         author="Lars Terkelsen (contributor); SFZ conversion by S. Christian Collins", license="unknown",
         note=" Every semitone G3-A6, two dynamics. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
-    "marimba-terkelsen": dict(fam="strike", owner="sccollins", dir="Terkelsen.Marimba", sfz="Terkelsen's Marimba.sfz", shift=24, shift_note=" (the SFZ puts the low C on key 24; it sounds C3)",
+    "marimba-terkelsen": dict(fam="strike", no_strings=True, owner="sccollins", dir="Terkelsen.Marimba", sfz="Terkelsen's Marimba.sfz", shift=24, shift_note=" (the SFZ puts the low C on key 24; it sounds C3)",
         en="Marimba (Terkelsen's)", zh="马林巴（Terkelsen 采样）",
         title="Terkelsen.Marimba (SFZ conversion of a GigaSampler library, commit 473e8dc)", url="https://github.com/sfzinstruments/Terkelsen.Marimba",
         author="Lars Terkelsen (contributor); SFZ conversion by S. Christian Collins", license="unknown",
@@ -601,6 +601,23 @@ def muser(*a):
     return r.stdout + r.stderr
 
 
+NO_STRINGS = " The hum of the recording room below the note, and the ringing of other strings the extractor assumes, are taken out."
+def no_strings(t):
+    """Bars have no other strings to ring along, and nothing of theirs is below the note: what is there is the recording room (a hum near 49 Hz, seconds long)."""
+    t["resonance"] = 0.0
+    for n in t["notes"]:
+        hz = 440 * 2 ** ((n["pitch"] - 69) / 12); n["partials"] = [p for p in n["partials"] if p["ratio"] > 0.9]
+        n["bands"] = [b for b in n["bands"] if b["hz"] * 1.42 > min(hz, 180)]
+        for b in n["bands"]:
+            if b["hz"] < 0.9 * hz: b["t60"] = min(b["t60"], 0.3); b.pop("tail", None); b.pop("tail_t60", None)
+    # two soft top notes were nothing but hum: the tone of the next louder recording, as much softer as on the nearest key that has both
+    top = lambda n: max(p["amp"] + p["fast_amp"] for p in n["partials"]); at = {(n["pitch"], n["velocity"]): n for n in t["notes"]}; vs = sorted({v for _, v in at})
+    for n in [n for n in t["notes"] if not n["partials"]]:
+        v = n["velocity"]; up = vs[vs.index(v) + 1]
+        near = min((k for k, w in at if w == v and at[k, v]["partials"] and at[k, up]["partials"]), key=lambda k: abs(k - n["pitch"])); g = top(at[near, v]) / top(at[near, up])
+        n["partials"] = [dict(p, amp=p["amp"] * g, fast_amp=p["fast_amp"] * g) for p in at[n["pitch"], up]["partials"]]
+
+
 def build(name):
     spec = LIBS[name]; fam = spec["fam"]; held = spec.get("mode") == "held"; opts = (["--held"] if held else []) + list(spec.get("opts", []))
     work = tempfile.mkdtemp(); info = write_notes(spec, spec["sfz"], work, held); n = info["n"]; short_dir = None
@@ -616,6 +633,7 @@ def build(name):
     else: db = float(re.search(r"mean spectral difference ([\d.]+) dB", muser("yinse", "compare", out, work)).group(1))
     t = json.load(open(out)); ps = sorted({round(x["pitch"]) for x in t["notes"]}); rng = "%s%d-%s%d" % (NAMES[ps[0] % 12], ps[0] // 12 - 1, NAMES[ps[-1] % 12], ps[-1] // 12 - 1)
     lnote = ""
+    if spec.get("no_strings"): no_strings(t); json.dump(t, open(out, "w"), ensure_ascii=False, separators=(",", ":")); lnote = NO_STRINGS
     if held and fam == "blow":                                                # 和 vcsl.py 一样：音域中间的音在参考响度上
         lv = note_levels("yinse:" + out, ps); up = float(np.clip(10 * np.log10(np.mean(10 ** (lv / 10))) - np.median(lv), 0, 12))
         if up >= 1.0:
