@@ -96,7 +96,7 @@
 - [x] 大锣、小锣：Jagadamba 的一套锣（CC BY 4.0，录音棚），哪种锣没写；音高不滑，不像京锣。他那些 `_02`/`_03`/`_04` 是放慢 2.5 倍的同一下，不是力度层
 - [x] 抄锣：pjcohen 的 tam-tam（CC BY 4.0）
 - [~] 借的（没找到逐下的录音）：大镲 = pjcohen 的军乐对镲（CC BY 4.0）；小镲 = 同一批移高 7 个半音；堂鼓 = 南狮鼓移高 7 个半音；排鼓 = 大鼓鼓皮边移高 5 / 8 / 10 / 12 / 15 个半音；云锣 = 小锣按五声音阶移；梆子 = hollandm 的木鱼块（CC0）。有了真的录音就换
-- 没收：ajaysm 的京剧打击乐数据集（CC BY 4.0，板鼓 / 大锣 / 铙钹 / 小锣各 50-65 下，录音棚），但都是从演奏里切的，尾音截短了（铙钹在 -20 到 -40 dB 就断了）；Logicogonist "China Yunnan"、garogourou Cymbgong（加了效果）；kevp888、d33ko、Glen_Hoban（NC）；舞狮现场、xserra（整段演奏）
+- 没收：ajaysm 的京剧打击乐数据集（CC BY 4.0，板鼓 / 大锣 / 铙钹 / 小锣各 50-65 下，录音棚），但都是从演奏里切的，尾音大多截短了（铙钹在 -20 到 -40 dB 就断了），不适合这套；例外：大锣 daluo_43–46 是放开的重敲，尾音 4.5–9 秒，京剧锣鼓 `kit/cloudbeer/jingju-luogu` 的大锣用它们重做了；Logicogonist "China Yunnan"、garogourou Cymbgong（加了效果）；kevp888、d33ko、Glen_Hoban（NC）；舞狮现场、xserra（整段演奏）
 
 ## 已经收了的其他来源
 
