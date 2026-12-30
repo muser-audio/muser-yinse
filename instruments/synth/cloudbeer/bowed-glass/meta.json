@@ -1,0 +1,31 @@
+{
+  "name": "bowed-glass",
+  "owner": "cloudbeer",
+  "zh": "拉玻璃杯",
+  "family": "synth",
+  "description": "Bowed glass: a violin bow on the rim of a glass. Pure, cold and slow to speak, with a slight tremble; chords hang in the air like frost. Night scenes, quiet intros",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "The sound is the material, not a wavetable: the oscillator is silent."
+  },
+  "macros": {
+    "press": "the bow presses harder: the tone gets an edge",
+    "bell": "the glass turns towards a bell"
+  },
+  "made": {
+    "date": "2026-12-30",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs a muser newer than 0.10.2."
+  },
+  "tags": [
+    "in tune",
+    "dark",
+    "steady",
+    "soft",
+    "held"
+  ]
+}

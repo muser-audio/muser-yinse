@@ -1,0 +1,83 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "breathing-bass",
+ "zh": "会喘的贝斯",
+ "description": "Breathing bass: every harmonic of a low saw flutters by itself while all of them are slowly squeezed together and let go again. Warm, uneasy, alive on a held note",
+ "kind": "bass",
+ "range": [
+  28,
+  60
+ ],
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.6,
+   "partials": {
+    "breathe": 0.7,
+    "rate": 5,
+    "wide": 0.4
+   }
+  }
+ ],
+ "tables": {
+  "a": {
+   "frames": [
+    "saw",
+    "square",
+    "sine"
+   ]
+  }
+ },
+ "voice": {
+  "polyphony": 4
+ },
+ "filter": {
+  "model": "ladder",
+  "cutoff": 1400,
+  "resonance": 0.25,
+  "drive_db": 5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.005,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 0.15
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "beats": 2
+  }
+ ],
+ "macros": [
+  {
+   "name": "open",
+   "value": 0.0
+  },
+  {
+   "name": "squeeze",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "osc1.stretch",
+   "amount": -0.12
+  },
+  {
+   "source": "squeeze",
+   "target": "osc1.stretch",
+   "amount": -0.15
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  }
+ ],
+ "level_db": 2.9
+}

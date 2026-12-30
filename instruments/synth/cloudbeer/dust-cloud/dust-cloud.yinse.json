@@ -1,0 +1,88 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "dust-cloud",
+ "zh": "一团云",
+ "description": "Dust cloud: a saw taken apart, every harmonic somewhere else, each swelling and fading on its own and each in its own place between left and right. One or two notes are enough: it is weather, not harmony",
+ "kind": "pad",
+ "range": [
+  33,
+  72
+ ],
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.6,
+   "partials": {
+    "scatter": 0.35,
+    "breathe": 1,
+    "rate": 0.8,
+    "wide": 1,
+    "seed": 3
+   }
+  }
+ ],
+ "tables": {
+  "a": {
+   "frames": [
+    "saw",
+    "square",
+    "sine"
+   ]
+  }
+ },
+ "voice": {
+  "polyphony": 10
+ },
+ "filter": {
+  "model": "lp12",
+  "cutoff": 3000,
+  "resonance": 0.1,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 1.2,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 2.5
+  }
+ },
+ "macros": [
+  {
+   "name": "order",
+   "value": 0.0
+  },
+  {
+   "name": "open",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "order",
+   "target": "osc1.scatter",
+   "amount": -0.35
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  },
+  {
+   "source": "wheel",
+   "target": "osc1.scatter",
+   "amount": 0.4
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.35,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 6.0
+}

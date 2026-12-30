@@ -1,0 +1,76 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "struck-glass",
+ "zh": "敲玻璃杯",
+ "description": "Struck glass: a drinking glass hit with something hard. High and short, a little different in tone from key to key. Sparkle over a verse, music-box tunes, one note at a cut",
+ "kind": "bell",
+ "range": [
+  60,
+  100
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0
+  }
+ ],
+ "body": {
+  "shape": "glass",
+  "to": "bell",
+  "morph": 0.0,
+  "play": "strike",
+  "decay": 2.6,
+  "damp": 0.35,
+  "hard": 1.0,
+  "wide": 0.3,
+  "noise": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.001,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 1.0
+  }
+ },
+ "macros": [
+  {
+   "name": "soft",
+   "value": 0.0
+  },
+  {
+   "name": "bell",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "soft",
+   "target": "body.hard",
+   "amount": -0.7
+  },
+  {
+   "source": "bell",
+   "target": "body.morph",
+   "amount": 1.0
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": 9.6
+}

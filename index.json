@@ -10164,6 +10164,13 @@
         "dirt"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy"
+      ],
       "kb": 1
     },
     {
@@ -10186,6 +10193,14 @@
         "dirt"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy",
+        "plucked"
+      ],
       "kb": 1
     },
     {
@@ -10206,6 +10221,14 @@
       ],
       "macros": [],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -10229,6 +10252,14 @@
         "square"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -10252,6 +10283,14 @@
         "swell"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -10273,6 +10312,13 @@
         "length"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "punchy"
+      ],
       "layers": [
         "yinse:synth/cloudbeer/supersaw",
         "yinse:synth/cloudbeer/pluck",
@@ -10300,6 +10346,15 @@
         "length"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "restless",
+        "moving",
+        "wide",
+        "punchy",
+        "plucked"
+      ],
       "kb": 2
     },
     {
@@ -10320,6 +10375,14 @@
         "travel"
       ],
       "swap": "loose",
+      "tags": [
+        "bell-like",
+        "warm",
+        "moving",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         "yinse:synth/cloudbeer/evolving-pad",
         null
@@ -10347,6 +10410,14 @@
         "breath"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null,
         null,
@@ -10376,6 +10447,14 @@
         "breath"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null,
         null,
@@ -10405,6 +10484,13 @@
         "breath"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "wide",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -10431,6 +10517,14 @@
         "breath"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null,
         null,
@@ -10460,6 +10554,13 @@
         "breath"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "soft"
+      ],
       "layers": [
         null,
         null,
@@ -10489,6 +10590,13 @@
         "breath"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "wide",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -10512,6 +10620,14 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "layers": [
         "yinse:synth/cloudbeer/fm-bell",
         "yinse:synth/cloudbeer/warm-pad"
@@ -10536,6 +10652,13 @@
         "metal"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "bright",
+        "moving",
+        "wide",
+        "punchy"
+      ],
       "layers": [
         null
       ],
@@ -10559,6 +10682,14 @@
         "shimmer"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -10584,6 +10715,12 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "moving",
+        "punchy"
+      ],
       "kb": 2
     },
     {
@@ -10604,6 +10741,12 @@
         "air"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -10627,10 +10770,105 @@
         "bounce"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "punchy",
+        "plucked"
+      ],
       "layers": [
         null
       ],
       "kb": 3
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/bowed-glass",
+      "owner": "cloudbeer",
+      "name": "bowed-glass",
+      "zh": "拉玻璃杯",
+      "description": "Bowed glass: a violin bow on the rim of a glass. Pure, cold and slow to speak, with a slight tremble; chords hang in the air like frost. Night scenes, quiet intros",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        88
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "press",
+        "bell"
+      ],
+      "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "soft",
+        "held"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/breathing-bass",
+      "owner": "cloudbeer",
+      "name": "breathing-bass",
+      "zh": "会喘的贝斯",
+      "description": "Breathing bass: every harmonic of a low saw flutters by itself while all of them are slowly squeezed together and let go again. Warm, uneasy, alive on a held note",
+      "license": "Apache-2.0",
+      "range": [
+        28,
+        60
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [],
+      "macros": [
+        "open",
+        "squeeze"
+      ],
+      "swap": "loose",
+      "tags": [
+        "bell-like",
+        "dark",
+        "steady",
+        "punchy",
+        "held"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/breathing-saws",
+      "owner": "cloudbeer",
+      "name": "breathing-saws",
+      "zh": "一开一合",
+      "description": "Breathing saws: five saws split between two howling filters side by side, a low-pass and a high-pass, moving against each other - the sound parts in the middle and closes again every six seconds. Wide pads that never stand still",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "open",
+        "howl"
+      ],
+      "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "soft"
+      ],
+      "kb": 2
     },
     {
       "spec": "yinse:synth/cloudbeer/chaos-lead",
@@ -10653,6 +10891,14 @@
         "chaos"
       ],
       "swap": "tight",
+      "tags": [
+        "bell-like",
+        "warm",
+        "moving",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -10675,6 +10921,14 @@
         "thin"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -10695,10 +10949,47 @@
         "vowel"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "bright",
+        "moving",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null
       ],
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/chord-in-a-note",
+      "owner": "cloudbeer",
+      "name": "chord-in-a-note",
+      "zh": "一个音开成和弦",
+      "description": "Chord in a note: play one key. It starts as a saw, and over two seconds its harmonics lean towards a minor seventh until the single note is a chord - one sound, not four. Play roots, not chords",
+      "license": "Apache-2.0",
+      "range": [
+        33,
+        64
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "chord",
+        "open"
+      ],
+      "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "wide",
+        "punchy",
+        "held"
+      ],
+      "kb": 1
     },
     {
       "spec": "yinse:synth/cloudbeer/cicadas",
@@ -10720,6 +11011,15 @@
         "near"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "harsh",
+        "bright",
+        "steady",
+        "narrow",
+        "soft",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -10742,6 +11042,14 @@
         "bite"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "bright",
+        "steady",
+        "narrow",
+        "punchy",
+        "plucked"
+      ],
       "kb": 1
     },
     {
@@ -10762,6 +11070,15 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "restless",
+        "moving",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "layers": [
         null,
         null,
@@ -10788,6 +11105,13 @@
         "frost"
       ],
       "swap": "tight",
+      "tags": [
+        "bell-like",
+        "warm",
+        "moving",
+        "wide",
+        "punchy"
+      ],
       "layers": [
         null
       ],
@@ -10811,10 +11135,48 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "soft",
+        "held"
+      ],
       "layers": [
         null
       ],
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/diode-acid",
+      "owner": "cloudbeer",
+      "name": "diode-acid",
+      "zh": "二极管酸贝斯",
+      "description": "Diode acid: a saw into a diode-ladder low-pass close to howling. The filter saturates as it sings, so the squelch is rubbery and nasal instead of clean; hard notes open it, overlapping notes slide. Acid lines, mono",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "squelch",
+        "square"
+      ],
+      "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
+      "kb": 1
     },
     {
       "spec": "yinse:synth/cloudbeer/downer",
@@ -10836,6 +11198,14 @@
         "length"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "warm",
+        "moving",
+        "wide",
+        "punchy",
+        "plucked"
+      ],
       "kb": 1
     },
     {
@@ -10857,6 +11227,13 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "soft"
+      ],
       "layers": [
         null
       ],
@@ -10880,9 +11257,46 @@
         "length"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "moving",
+        "wide",
+        "punchy",
+        "plucked"
+      ],
       "layers": [
         "yinse:synth/cloudbeer/pluck",
         "yinse:synth/cloudbeer/808-sub"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/dust-cloud",
+      "owner": "cloudbeer",
+      "name": "dust-cloud",
+      "zh": "一团云",
+      "description": "Dust cloud: a saw taken apart, every harmonic somewhere else, each swelling and fading on its own and each in its own place between left and right. One or two notes are enough: it is weather, not harmony",
+      "license": "Apache-2.0",
+      "range": [
+        33,
+        72
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "order",
+        "open"
+      ],
+      "swap": "loose",
+      "tags": [
+        "bell-like",
+        "warm",
+        "steady",
+        "wide",
+        "soft",
+        "held"
       ],
       "kb": 1
     },
@@ -10902,6 +11316,14 @@
       "tables": [],
       "macros": [],
       "swap": "tight",
+      "tags": [
+        "bell-like",
+        "dark",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -10923,6 +11345,14 @@
       "tables": [],
       "macros": [],
       "swap": "tight",
+      "tags": [
+        "bell-like",
+        "dark",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -10949,6 +11379,13 @@
         "travel"
       ],
       "swap": "loose",
+      "tags": [
+        "bell-like",
+        "dark",
+        "moving",
+        "wide",
+        "soft"
+      ],
       "kb": 2
     },
     {
@@ -10971,7 +11408,44 @@
         "edge"
       ],
       "swap": "tight",
+      "tags": [
+        "bell-like",
+        "warm",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/filter-whistle",
+      "owner": "cloudbeer",
+      "name": "filter-whistle",
+      "zh": "滤波器的口哨",
+      "description": "Filter whistle: there is hardly an oscillator here - a ladder filter turned up until it sings by itself, played from the keys. Pure, a little unsteady, sliding between notes. A lonely lead, mono",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        84
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "breath"
+      ],
+      "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "punchy",
+        "held"
+      ],
+      "kb": 1
     },
     {
       "spec": "yinse:synth/cloudbeer/fm-bass",
@@ -10993,6 +11467,13 @@
         "knock"
       ],
       "swap": "tight",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy"
+      ],
       "kb": 1
     },
     {
@@ -11015,6 +11496,14 @@
         "metal"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "bright",
+        "steady",
+        "narrow",
+        "punchy",
+        "plucked"
+      ],
       "kb": 1
     },
     {
@@ -11038,6 +11527,12 @@
         "bark"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "punchy"
+      ],
       "kb": 2
     },
     {
@@ -11061,6 +11556,14 @@
         "pulse"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -11081,6 +11584,14 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null,
         null,
@@ -11107,6 +11618,13 @@
         "rough"
       ],
       "swap": "tight",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "wide",
+        "soft"
+      ],
       "layers": [
         null
       ],
@@ -11132,7 +11650,73 @@
         "whine"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/gathering",
+      "owner": "cloudbeer",
+      "name": "gathering",
+      "zh": "从乱到齐",
+      "description": "Gathering: every note begins as a mess of harmonics and pulls itself together within two and a half seconds until it is in tune. Slow chords or a slow bass line; the arrival is the event",
+      "license": "Apache-2.0",
+      "range": [
+        33,
+        76
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "chaos",
+        "open"
+      ],
+      "swap": "loose",
+      "tags": [
+        "bell-like",
+        "warm",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/glass-chimes",
+      "owner": "cloudbeer",
+      "name": "glass-chimes",
+      "zh": "玻璃风铃",
+      "description": "Glass chimes: small pieces of glass in the wind. The harmonics are spread and scattered, and no two strikes are bent quite the same. High sparse notes, wide",
+      "license": "Apache-2.0",
+      "range": [
+        57,
+        96
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "wild",
+        "warm"
+      ],
+      "swap": "loose",
+      "tags": [
+        "bell-like",
+        "warm",
+        "steady",
+        "wide",
+        "punchy",
+        "plucked"
+      ],
+      "kb": 2
     },
     {
       "spec": "yinse:synth/cloudbeer/glass-choir",
@@ -11152,6 +11736,13 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "soft"
+      ],
       "layers": [
         null,
         "yinse:synth/cloudbeer/ring-bell"
@@ -11179,6 +11770,14 @@
         "bark"
       ],
       "swap": "loose",
+      "tags": [
+        "bell-like",
+        "warm",
+        "moving",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -11199,6 +11798,12 @@
         "shine"
       ],
       "swap": "tight",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "punchy"
+      ],
       "layers": [
         null
       ],
@@ -11225,6 +11830,43 @@
         "talk"
       ],
       "swap": "tight",
+      "tags": [
+        "unpitched",
+        "dark",
+        "moving",
+        "punchy",
+        "held"
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/growling-bow",
+      "owner": "cloudbeer",
+      "name": "growling-bow",
+      "zh": "越拉越狠",
+      "description": "Growling bow: a heavy string on its way to being an iron bar, and a bow that presses harder and harder over two beats until it chokes, then starts again. Hold a note and it works by itself. Dark, physical bass lines, mono",
+      "license": "Apache-2.0",
+      "range": [
+        28,
+        60
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "press",
+        "open"
+      ],
+      "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "moving",
+        "soft",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -11245,6 +11887,13 @@
         "glass"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "warm",
+        "restless",
+        "moving",
+        "punchy"
+      ],
       "layers": [
         null
       ],
@@ -11270,6 +11919,41 @@
         "beat"
       ],
       "swap": "tight",
+      "tags": [
+        "unpitched",
+        "dark",
+        "restless",
+        "moving",
+        "narrow",
+        "punchy",
+        "plucked"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/hollow-iron",
+      "owner": "cloudbeer",
+      "name": "hollow-iron",
+      "zh": "空心的铁",
+      "description": "Hollow iron: every harmonic but the first is moved up by half a note's worth, which is what iron pipes sound like. Clear enough for tunes, strange enough to be noticed",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        88
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "twist"
+      ],
+      "swap": "loose",
+      "tags": [
+        "bell-like",
+        "dark",
+        "steady",
+        "punchy"
+      ],
       "kb": 1
     },
     {
@@ -11292,6 +11976,14 @@
         "reed"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -11315,6 +12007,14 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "warm",
+        "moving",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -11336,10 +12036,79 @@
         "air"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "layers": [
         null
       ],
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/iron-reed",
+      "owner": "cloudbeer",
+      "name": "iron-reed",
+      "zh": "铁块上的簧片",
+      "description": "Iron reed: a reed fixed to a plate of iron, which nobody could build. It blows like a horn and rings like scrap metal. A growling lead for low registers, mono with a short slide",
+      "license": "Apache-2.0",
+      "range": [
+        33,
+        72
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "bite",
+        "dull"
+      ],
+      "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "wide",
+        "held"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/iron-sheet",
+      "owner": "cloudbeer",
+      "name": "iron-sheet",
+      "zh": "一块铁皮",
+      "description": "Iron sheet: a big plate of iron hit hard. It has no real note: low keys are a scrapyard gong, high ones a pan. For accents, transitions and scenes, one hit at a time",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        72
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "soft",
+        "dull"
+      ],
+      "swap": "tight",
+      "tags": [
+        "bell-like",
+        "bright",
+        "steady",
+        "wide",
+        "punchy",
+        "plucked"
+      ],
+      "kb": 1
     },
     {
       "spec": "yinse:synth/cloudbeer/kalimba",
@@ -11359,6 +12128,13 @@
         "clank"
       ],
       "swap": "tight",
+      "tags": [
+        "bell-like",
+        "warm",
+        "steady",
+        "punchy",
+        "plucked"
+      ],
       "layers": [
         null
       ],
@@ -11384,6 +12160,14 @@
         "length"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "warm",
+        "restless",
+        "moving",
+        "punchy",
+        "plucked"
+      ],
       "kb": 1
     },
     {
@@ -11405,6 +12189,14 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -11430,6 +12222,14 @@
         "dream"
       ],
       "swap": "tight",
+      "tags": [
+        "bell-like",
+        "warm",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 3
     },
     {
@@ -11450,6 +12250,13 @@
         "wood"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "punchy",
+        "plucked"
+      ],
       "layers": [
         null
       ],
@@ -11473,6 +12280,13 @@
         "ping"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "bright",
+        "steady",
+        "punchy",
+        "plucked"
+      ],
       "layers": [
         null
       ],
@@ -11498,6 +12312,14 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "bell-like",
+        "dark",
+        "restless",
+        "moving",
+        "narrow",
+        "punchy"
+      ],
       "kb": 2
     },
     {
@@ -11520,6 +12342,40 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "punchy"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/one-finger-chords",
+      "owner": "cloudbeer",
+      "name": "one-finger-chords",
+      "zh": "一根手指弹和弦",
+      "description": "One-finger chords: every key plucks a whole minor seventh chord, melted into one instrument. Play the root line, or an arpeggio, and the harmony comes along by itself",
+      "license": "Apache-2.0",
+      "range": [
+        33,
+        76
+      ],
+      "articulations": [],
+      "kind": "pluck",
+      "tables": [],
+      "macros": [
+        "loose"
+      ],
+      "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "wide",
+        "punchy",
+        "plucked"
+      ],
       "kb": 1
     },
     {
@@ -11542,6 +12398,14 @@
         "upper"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -11562,6 +12426,14 @@
         "climb"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "warm",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null,
         null
@@ -11589,6 +12461,14 @@
         "breath"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null,
         null
@@ -11615,6 +12495,44 @@
         "length"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "punchy",
+        "plucked"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/plucked-wire",
+      "owner": "cloudbeer",
+      "name": "plucked-wire",
+      "zh": "拨一根钢丝",
+      "description": "Plucked wire: a steel string picked near its end, over a wooden box. No recording and no wavetable: the string is worked out while it rings, so every key and every strength is its own. Between a harp and a guitar",
+      "license": "Apache-2.0",
+      "range": [
+        33,
+        84
+      ],
+      "articulations": [],
+      "kind": "pluck",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "edge",
+        "short"
+      ],
+      "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "wide",
+        "punchy",
+        "plucked"
+      ],
       "kb": 1
     },
     {
@@ -11638,6 +12556,14 @@
         "ring"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -11658,6 +12584,13 @@
         "cry"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "punchy",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -11681,6 +12614,14 @@
         "primes"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -11705,6 +12646,14 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -11730,6 +12679,13 @@
         "squeeze"
       ],
       "swap": "loose",
+      "tags": [
+        "bell-like",
+        "dark",
+        "moving",
+        "wide",
+        "punchy"
+      ],
       "kb": 2
     },
     {
@@ -11752,6 +12708,13 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "bell-like",
+        "dark",
+        "steady",
+        "soft",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -11775,6 +12738,12 @@
         "tuning"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "bright",
+        "moving",
+        "punchy"
+      ],
       "kb": 2
     },
     {
@@ -11798,6 +12767,43 @@
         "length"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "warm",
+        "moving",
+        "wide",
+        "punchy",
+        "plucked"
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/reed-tube",
+      "owner": "cloudbeer",
+      "name": "reed-tube",
+      "zh": "一根芦管",
+      "description": "Reed tube: a stopped tube with a reed on it - hollow and woody, somewhere near a clarinet, but not a copy of one. Lean on the wheel and the player bites the reed. Slow low melodies, mono",
+      "license": "Apache-2.0",
+      "range": [
+        40,
+        79
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "bite",
+        "blow"
+      ],
+      "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -11820,6 +12826,13 @@
         "growl"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "punchy",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -11843,6 +12856,14 @@
         "bite"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "moving",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -11865,6 +12886,14 @@
         "length"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "soft",
+        "plucked"
+      ],
       "kb": 2
     },
     {
@@ -11887,6 +12916,14 @@
         "clang"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "narrow",
+        "punchy",
+        "plucked"
+      ],
       "kb": 1
     },
     {
@@ -11908,6 +12945,14 @@
         "glass"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -11933,6 +12978,43 @@
         "noise"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "harsh",
+        "bright",
+        "moving",
+        "wide",
+        "soft",
+        "held"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/rising-harmonics",
+      "owner": "cloudbeer",
+      "name": "rising-harmonics",
+      "zh": "泛音一个个来",
+      "description": "Rising harmonics: the note arrives in pieces - first the lowest, then one harmonic after another over two seconds, like lights going on up a tower. Held notes; each key is a small arpeggio of its own",
+      "license": "Apache-2.0",
+      "range": [
+        33,
+        72
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [],
+      "macros": [
+        "iron"
+      ],
+      "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -11956,6 +13038,13 @@
         "bite"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy"
+      ],
       "kb": 2
     },
     {
@@ -11979,7 +13068,71 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy"
+      ],
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/saw-becomes-bell",
+      "owner": "cloudbeer",
+      "name": "saw-becomes-bell",
+      "zh": "锯齿变钟又变回来",
+      "description": "Saw becomes bell: a plain saw whose harmonics slowly drift apart until it is a bell, six seconds away, and then find their way back. For one long note or an open fifth under a scene",
+      "license": "Apache-2.0",
+      "range": [
+        33,
+        72
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "bell",
+        "open"
+      ],
+      "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "punchy",
+        "held"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/saws-in-a-plate",
+      "owner": "cloudbeer",
+      "name": "saws-in-a-plate",
+      "zh": "锯齿波灌进铁板",
+      "description": "Saws in a plate: five saws are not heard themselves; they are poured into something that keeps changing between an iron plate and a string, and that is what rings. A pad with a room made of metal inside it",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "dull",
+        "metal"
+      ],
+      "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "soft"
+      ],
+      "kb": 1
     },
     {
       "spec": "yinse:synth/cloudbeer/short-wave",
@@ -12003,6 +13156,13 @@
         "hiss"
       ],
       "swap": "loose",
+      "tags": [
+        "bell-like",
+        "bright",
+        "moving",
+        "wide",
+        "soft"
+      ],
       "kb": 3
     },
     {
@@ -12024,6 +13184,13 @@
         "metal"
       ],
       "swap": "tight",
+      "tags": [
+        "unpitched",
+        "warm",
+        "moving",
+        "punchy",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -12047,6 +13214,14 @@
       ],
       "macros": [],
       "swap": "loose",
+      "tags": [
+        "bell-like",
+        "warm",
+        "moving",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -12067,10 +13242,47 @@
         "felt"
       ],
       "swap": "loose",
+      "tags": [
+        "bell-like",
+        "dark",
+        "steady",
+        "punchy",
+        "plucked"
+      ],
       "layers": [
         null
       ],
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/string-into-bell",
+      "owner": "cloudbeer",
+      "name": "string-into-bell",
+      "zh": "弦变成钟",
+      "description": "String into bell: plucked, it is a string; while it rings it slowly turns into a bell. The change takes a second and a half, so long notes tell the whole story and short ones stay a harp. Openings, endings, a melody with room around it",
+      "license": "Apache-2.0",
+      "range": [
+        40,
+        88
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "bell",
+        "hard"
+      ],
+      "swap": "tight",
+      "tags": [
+        "bell-like",
+        "warm",
+        "moving",
+        "wide",
+        "punchy"
+      ],
+      "kb": 1
     },
     {
       "spec": "yinse:synth/cloudbeer/string-machine",
@@ -12092,6 +13304,43 @@
         "bow"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "soft"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/struck-glass",
+      "owner": "cloudbeer",
+      "name": "struck-glass",
+      "zh": "敲玻璃杯",
+      "description": "Struck glass: a drinking glass hit with something hard. High and short, a little different in tone from key to key. Sparkle over a verse, music-box tunes, one note at a cut",
+      "license": "Apache-2.0",
+      "range": [
+        60,
+        100
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "soft",
+        "bell"
+      ],
+      "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "punchy",
+        "plucked"
+      ],
       "kb": 1
     },
     {
@@ -12114,6 +13363,13 @@
         "crack"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "punchy",
+        "plucked"
+      ],
       "kb": 2
     },
     {
@@ -12137,6 +13393,13 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -12159,6 +13422,14 @@
         "depth"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "moving",
+        "wide",
+        "soft",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -12181,6 +13452,13 @@
         "scream"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "bright",
+        "moving",
+        "punchy",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -12203,6 +13481,14 @@
         "tear"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -12223,6 +13509,14 @@
         "length"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "wide",
+        "punchy",
+        "plucked"
+      ],
       "layers": [
         null
       ],
@@ -12248,6 +13542,43 @@
         "upper"
       ],
       "swap": "tight",
+      "tags": [
+        "bell-like",
+        "dark",
+        "steady",
+        "punchy",
+        "held"
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/talking-bass",
+      "owner": "cloudbeer",
+      "name": "talking-bass",
+      "zh": "会说话的贝斯",
+      "description": "Talking bass: three saws through a driven ladder filter and then a mouth, whose vowel moves once a beat. It says something like 'wow-ee-ah' on every note. Bass lines that answer the singer, mono",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "mouth",
+        "drive"
+      ],
+      "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "punchy"
+      ],
       "kb": 2
     },
     {
@@ -12266,6 +13597,13 @@
       "tables": [],
       "macros": [],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "moving",
+        "wide",
+        "punchy"
+      ],
       "layers": [
         null,
         "yinse:synth/cloudbeer/fm-bell"
@@ -12293,6 +13631,14 @@
         "roll"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "bright",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null,
         null
@@ -12319,7 +13665,46 @@
         "tin"
       ],
       "swap": "tight",
+      "tags": [
+        "unpitched",
+        "bright",
+        "restless",
+        "moving",
+        "punchy",
+        "plucked"
+      ],
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/torn-bass",
+      "owner": "cloudbeer",
+      "name": "torn-bass",
+      "zh": "撕开的贝斯",
+      "description": "Torn bass: one oscillator shakes the cutoff of a screaming filter at audio speed, and a half-beat curve decides how hard - every half beat the note rips open and closes again. Heavy electronic drops, mono",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        55
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "tear",
+        "dark"
+      ],
+      "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "restless",
+        "moving",
+        "narrow",
+        "punchy"
+      ],
+      "kb": 1
     },
     {
       "spec": "yinse:synth/cloudbeer/trance-gate",
@@ -12342,6 +13727,15 @@
         "chop"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "warm",
+        "restless",
+        "moving",
+        "wide",
+        "punchy",
+        "plucked"
+      ],
       "kb": 2
     },
     {
@@ -12362,6 +13756,13 @@
         "strike"
       ],
       "swap": "tight",
+      "tags": [
+        "unpitched",
+        "warm",
+        "steady",
+        "wide",
+        "punchy"
+      ],
       "layers": [
         null
       ],
@@ -12386,6 +13787,14 @@
         "hollow"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -12410,6 +13819,14 @@
         "below"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "wide",
+        "punchy",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -12434,6 +13851,14 @@
         "light"
       ],
       "swap": "loose",
+      "tags": [
+        "in tune",
+        "dark",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "layers": [
         null
       ],
@@ -12457,6 +13882,12 @@
         "mallet"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "punchy"
+      ],
       "layers": [
         null
       ],
@@ -12481,6 +13912,13 @@
         "glass"
       ],
       "swap": "tight",
+      "tags": [
+        "bell-like",
+        "warm",
+        "moving",
+        "wide",
+        "punchy"
+      ],
       "layers": [
         null
       ],
@@ -12506,6 +13944,14 @@
         "open"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "steady",
+        "wide",
+        "soft",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -12526,6 +13972,13 @@
         "deep"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "dark",
+        "moving",
+        "punchy",
+        "plucked"
+      ],
       "layers": [
         null
       ],
@@ -12551,6 +14004,14 @@
         "breath"
       ],
       "swap": "tight",
+      "tags": [
+        "in tune",
+        "warm",
+        "steady",
+        "narrow",
+        "punchy",
+        "held"
+      ],
       "kb": 1
     },
     {
@@ -12573,6 +14034,14 @@
         "howl"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "warm",
+        "moving",
+        "wide",
+        "soft",
+        "held"
+      ],
       "kb": 2
     },
     {
@@ -12595,6 +14064,14 @@
         "wobble"
       ],
       "swap": "loose",
+      "tags": [
+        "unpitched",
+        "dark",
+        "restless",
+        "moving",
+        "punchy",
+        "held"
+      ],
       "kb": 1
     }
   ],

@@ -1,0 +1,66 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "iron-sheet",
+ "zh": "一块铁皮",
+ "description": "Iron sheet: a big plate of iron hit hard. It has no real note: low keys are a scrapyard gong, high ones a pan. For accents, transitions and scenes, one hit at a time",
+ "kind": "fx",
+ "range": [
+  24,
+  72
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0
+  }
+ ],
+ "body": {
+  "shape": "plate",
+  "play": "strike",
+  "decay": 5,
+  "damp": 0.1,
+  "hard": 1.0,
+  "at": 0.23,
+  "wide": 0.9,
+  "noise": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.001,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 2.0
+  }
+ },
+ "macros": [
+  {
+   "name": "soft",
+   "value": 0.0
+  },
+  {
+   "name": "dull",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "soft",
+   "target": "body.hard",
+   "amount": -0.7
+  },
+  {
+   "source": "dull",
+   "target": "body.damp",
+   "amount": 0.5
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": 5.5
+}

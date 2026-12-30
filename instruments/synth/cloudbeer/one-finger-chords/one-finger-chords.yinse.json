@@ -1,0 +1,94 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "one-finger-chords",
+ "zh": "一根手指弹和弦",
+ "description": "One-finger chords: every key plucks a whole minor seventh chord, melted into one instrument. Play the root line, or an arpeggio, and the harmony comes along by itself",
+ "kind": "pluck",
+ "range": [
+  33,
+  76
+ ],
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.6,
+   "partials": {
+    "notes": [
+     0,
+     3,
+     7,
+     10
+    ],
+    "pull": 1,
+    "decay": 3.5,
+    "damp": 0.3,
+    "wide": 0.7
+   }
+  }
+ ],
+ "tables": {
+  "a": {
+   "harmonics": [
+    1.0,
+    0.7407,
+    0.5882,
+    0.4878,
+    0.4167,
+    0.3636,
+    0.3226,
+    0.2899,
+    0.2632,
+    0.241,
+    0.2222,
+    0.2062,
+    0.1923,
+    0.1802,
+    0.1695,
+    0.16,
+    0.1515,
+    0.1439,
+    0.137,
+    0.1307,
+    0.125,
+    0.1198,
+    0.1149,
+    0.1105
+   ]
+  }
+ },
+ "voice": {
+  "polyphony": 10
+ },
+ "env": {
+  "amp": {
+   "attack": 0.001,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 0.6
+  }
+ },
+ "macros": [
+  {
+   "name": "loose",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "loose",
+   "target": "osc1.pull",
+   "amount": -1.0
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.22,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 7.6
+}

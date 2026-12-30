@@ -1,0 +1,95 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "iron-reed",
+ "zh": "铁块上的簧片",
+ "description": "Iron reed: a reed fixed to a plate of iron, which nobody could build. It blows like a horn and rings like scrap metal. A growling lead for low registers, mono with a short slide",
+ "kind": "lead",
+ "range": [
+  33,
+  72
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0
+  }
+ ],
+ "body": {
+  "shape": "plate",
+  "play": "reed",
+  "force": 0.6,
+  "hard": 0.6,
+  "at": 0.3,
+  "decay": 0.9,
+  "damp": 0.45,
+  "wide": 0.6
+ },
+ "env": {
+  "amp": {
+   "attack": 0.03,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 0.3
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 5.0,
+   "delay": 0.35,
+   "rise": 0.5
+  }
+ ],
+ "macros": [
+  {
+   "name": "bite",
+   "value": 0.0
+  },
+  {
+   "name": "dull",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 0.1
+  },
+  {
+   "source": "bite",
+   "target": "body.hard",
+   "amount": 0.35
+  },
+  {
+   "source": "wheel",
+   "target": "body.hard",
+   "amount": 0.3
+  },
+  {
+   "source": "dull",
+   "target": "body.damp",
+   "amount": 0.4
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.05
+ },
+ "level_db": -4.8
+}

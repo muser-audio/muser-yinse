@@ -1,0 +1,86 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "saws-in-a-plate",
+ "zh": "锯齿波灌进铁板",
+ "description": "Saws in a plate: five saws are not heard themselves; they are poured into something that keeps changing between an iron plate and a string, and that is what rings. A pad with a room made of metal inside it",
+ "kind": "pad",
+ "range": [
+  36,
+  84
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.35,
+   "unison": {
+    "voices": 5,
+    "detune": 0.12,
+    "blend": 0.7,
+    "spread": 0.8
+   }
+  }
+ ],
+ "body": {
+  "shape": "plate",
+  "to": "string",
+  "morph": 0.5,
+  "play": "none",
+  "input": 1,
+  "dry": 0.15,
+  "decay": 2.5,
+  "damp": 0.3,
+  "at": 0.3,
+  "wide": 1
+ },
+ "env": {
+  "amp": {
+   "attack": 0.05,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 1.5
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 0.13,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "dull",
+   "value": 0.0
+  },
+  {
+   "name": "metal",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "body.morph",
+   "amount": 0.5
+  },
+  {
+   "source": "dull",
+   "target": "body.damp",
+   "amount": 0.4
+  },
+  {
+   "source": "metal",
+   "target": "body.morph",
+   "amount": -0.4
+  }
+ ],
+ "voice": {
+  "polyphony": 8
+ },
+ "level_db": -4.9
+}

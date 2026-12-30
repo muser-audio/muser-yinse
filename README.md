@@ -87,6 +87,12 @@ The ones below each show one way for a sound to move by itself or under the hand
 - Six envelopes; left and right phase: [`unfolding-flower`](instruments/synth/cloudbeer/unfolding-flower/), [`turning-room`](instruments/synth/cloudbeer/turning-room/)
 - Four sounds in the corners (`vector`): [`four-weathers`](instruments/synth/cloudbeer/four-weathers/), [`corner-steps`](instruments/synth/cloudbeer/corner-steps/)
 
+These need a muser newer than 0.10.2:
+
+- Filters with a temper (`diode`, `ms20`, `ladder`, `vowel`, two at once): [`diode-acid`](instruments/synth/cloudbeer/diode-acid/), [`talking-bass`](instruments/synth/cloudbeer/talking-bass/), [`torn-bass`](instruments/synth/cloudbeer/torn-bass/), [`filter-whistle`](instruments/synth/cloudbeer/filter-whistle/), [`breathing-saws`](instruments/synth/cloudbeer/breathing-saws/)
+- Things that ring when they are plucked, struck, bowed or blown, real and impossible ones (`body`): [`plucked-wire`](instruments/synth/cloudbeer/plucked-wire/), [`struck-glass`](instruments/synth/cloudbeer/struck-glass/), [`iron-sheet`](instruments/synth/cloudbeer/iron-sheet/), [`reed-tube`](instruments/synth/cloudbeer/reed-tube/), [`bowed-glass`](instruments/synth/cloudbeer/bowed-glass/), [`string-into-bell`](instruments/synth/cloudbeer/string-into-bell/), [`iron-reed`](instruments/synth/cloudbeer/iron-reed/), [`saws-in-a-plate`](instruments/synth/cloudbeer/saws-in-a-plate/), [`growling-bow`](instruments/synth/cloudbeer/growling-bow/)
+- Harmonics moved out of their places (`partials`): [`saw-becomes-bell`](instruments/synth/cloudbeer/saw-becomes-bell/), [`hollow-iron`](instruments/synth/cloudbeer/hollow-iron/), [`dust-cloud`](instruments/synth/cloudbeer/dust-cloud/), [`gathering`](instruments/synth/cloudbeer/gathering/), [`chord-in-a-note`](instruments/synth/cloudbeer/chord-in-a-note/), [`one-finger-chords`](instruments/synth/cloudbeer/one-finger-chords/), [`rising-harmonics`](instruments/synth/cloudbeer/rising-harmonics/), [`glass-chimes`](instruments/synth/cloudbeer/glass-chimes/), [`breathing-bass`](instruments/synth/cloudbeer/breathing-bass/)
+
 ### Versilian Community Sample Library
 
 84 instruments extracted from the [Versilian Community Sample Library](https://github.com/sgossner/VCSL) (CC0), all under the owner `vcsl`, made by one command, [`scripts/vcsl.py`](scripts/vcsl.py). The `marimba`, `xylophone`, `glockenspiel`, `timpani` and `concert-harp` here come from the same recording sessions as `strike/vsco/marimba`, `xylophone`, `glockenspiel`, `timpani` and `pluck/vsco/harp`, with more of them: marimba 30 samples (all 10 of the VSCO one among them), xylophone 16 (all 8) plus soft and hard mallets, glockenspiel 18 (all 6), timpani 15 (8 of the 14), concert harp 45 in two velocity layers (20 of the 23). Both are kept; the VSCO ones are unchanged:
@@ -197,6 +203,8 @@ scripts/index.py     checks every meta.json, writes index.json
 scripts/vsco.py      makes everything under instruments/*/vsco/ from VSCO 2 CE
 scripts/cello.py     makes bow/karoryfer/cello and cello-staccato from Karoryfer x bigcat cello
 scripts/alive.py     makes the synthesizer sounds that move by themselves
+scripts/materials.py makes the ones with unruly filters, ringing bodies and moved harmonics
+scripts/tags.py      measures the words the sound browser filters by (dark, wide, plucked ...)
 scripts/voices.py    makes the bel canto voices (two soloists, four choir sections), the throat singer and the clear overtone singer out of oscillators
 index.json           the list of all instruments
 local/               intermediate recordings, working notes (not committed)

@@ -1,0 +1,78 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "plucked-wire",
+ "zh": "拨一根钢丝",
+ "description": "Plucked wire: a steel string picked near its end, over a wooden box. No recording and no wavetable: the string is worked out while it rings, so every key and every strength is its own. Between a harp and a guitar",
+ "kind": "pluck",
+ "range": [
+  33,
+  84
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0
+  }
+ ],
+ "body": {
+  "shape": "string",
+  "play": "pluck",
+  "decay": 6,
+  "damp": 0.42,
+  "hard": 0.45,
+  "at": 0.14,
+  "stiff": 0.15,
+  "noise": 0.5,
+  "box": 0.5,
+  "box_size": 2
+ },
+ "env": {
+  "amp": {
+   "attack": 0.001,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 0.4
+  }
+ },
+ "macros": [
+  {
+   "name": "edge",
+   "value": 0.0
+  },
+  {
+   "name": "short",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "edge",
+   "target": "body.hard",
+   "amount": 0.45
+  },
+  {
+   "source": "edge",
+   "target": "body.at",
+   "amount": -0.07
+  },
+  {
+   "source": "short",
+   "target": "body.damp",
+   "amount": 0.45
+  },
+  {
+   "source": "velocity",
+   "target": "body.hard",
+   "amount": 0.2
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": 0.1
+}

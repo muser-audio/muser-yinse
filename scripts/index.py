@@ -330,8 +330,10 @@ def main() -> int:
                         errors.append(f"{where}: its wavetable {v} is not in this library")
                 if meta.get("swap", {}).get("fit") not in ("loose", "tight"):
                     errors.append(f"{where}: meta.json \"swap\": {{ \"fit\": \"loose\" | \"tight\", \"note\": … }} says whether another wavetable still makes this instrument")
-                synth = {"kind": t.get("kind", ""), "tables": tables, "macros": [m["name"] for m in t.get("macros", [])] or list(meta.get("macros", {})), "swap": meta.get("swap", {}).get("fit"),
+                synth = {"kind": t.get("kind", ""), "tables": tables, "macros": [m["name"] for m in t.get("macros", [])] or list(meta.get("macros", {})), "swap": meta.get("swap", {}).get("fit"), "tags": meta.get("tags", []),
                          **({"layers": [l.get("base") for l in t["layers"]]} if t.get("layers") else {})}
+                if not meta.get("tags"):
+                    warnings.append(f"{where}: no tags in meta.json (run scripts/tags.py): the sound browser cannot filter it by character")
                 synth_readme(d, rel, meta, t)
             if family_dir.name == "rack":                         # 机架：几台设备用线连起来；它的乐器（库里的）要在库里
                 pitches = t.get("range") or []

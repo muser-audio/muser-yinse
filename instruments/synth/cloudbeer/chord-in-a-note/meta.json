@@ -1,0 +1,32 @@
+{
+  "name": "chord-in-a-note",
+  "owner": "cloudbeer",
+  "zh": "一个音开成和弦",
+  "family": "synth",
+  "description": "Chord in a note: play one key. It starts as a saw, and over two seconds its harmonics lean towards a minor seventh until the single note is a chord - one sound, not four. Play roots, not chords",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Any table: its harmonics are what is moved about. Plain rich ones (a saw) show it best."
+  },
+  "macros": {
+    "chord": "the chord is there from the start",
+    "open": "opens the filter"
+  },
+  "made": {
+    "date": "2026-12-30",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs a muser newer than 0.10.2."
+  },
+  "tags": [
+    "in tune",
+    "warm",
+    "steady",
+    "wide",
+    "punchy",
+    "held"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "saw-becomes-bell",
+ "zh": "锯齿变钟又变回来",
+ "description": "Saw becomes bell: a plain saw whose harmonics slowly drift apart until it is a bell, six seconds away, and then find their way back. For one long note or an open fifth under a scene",
+ "kind": "pad",
+ "range": [
+  33,
+  72
+ ],
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.6,
+   "partials": {
+    "wide": 0.5
+   }
+  }
+ ],
+ "tables": {
+  "a": {
+   "frames": [
+    "saw",
+    "square",
+    "sine"
+   ]
+  }
+ },
+ "voice": {
+  "polyphony": 10
+ },
+ "filter": {
+  "model": "lp12",
+  "cutoff": 4000,
+  "resonance": 0.1,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.02,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 0.6
+  },
+  "env2": {
+   "attack": 6,
+   "decay": 6,
+   "sustain": 0,
+   "release": 1,
+   "curve": 0
+  }
+ },
+ "macros": [
+  {
+   "name": "bell",
+   "value": 0.0
+  },
+  {
+   "name": "open",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "osc1.stretch",
+   "amount": 0.28
+  },
+  {
+   "source": "bell",
+   "target": "osc1.stretch",
+   "amount": 0.25
+  },
+  {
+   "source": "wheel",
+   "target": "osc1.stretch",
+   "amount": 0.1
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  }
+ ],
+ "level_db": 6.7
+}

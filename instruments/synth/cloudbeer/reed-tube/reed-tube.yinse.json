@@ -1,0 +1,106 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "reed-tube",
+ "zh": "一根芦管",
+ "description": "Reed tube: a stopped tube with a reed on it - hollow and woody, somewhere near a clarinet, but not a copy of one. Lean on the wheel and the player bites the reed. Slow low melodies, mono",
+ "kind": "lead",
+ "range": [
+  40,
+  79
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0
+  }
+ ],
+ "body": {
+  "shape": "tube",
+  "play": "reed",
+  "force": 0.45,
+  "hard": 0.4,
+  "at": 0,
+  "decay": 0.7,
+  "damp": 0.55,
+  "noise": 0.5
+ },
+ "filter": {
+  "model": "lp12",
+  "cutoff": 3500,
+  "resonance": 0.1,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.02,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 0.12
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 5.0,
+   "delay": 0.35,
+   "rise": 0.5
+  }
+ ],
+ "macros": [
+  {
+   "name": "bite",
+   "value": 0.0
+  },
+  {
+   "name": "blow",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 0.08
+  },
+  {
+   "source": "bite",
+   "target": "body.hard",
+   "amount": 0.4
+  },
+  {
+   "source": "wheel",
+   "target": "body.hard",
+   "amount": 0.3
+  },
+  {
+   "source": "bite",
+   "target": "filter.cutoff",
+   "amount": 0.8
+  },
+  {
+   "source": "blow",
+   "target": "body.force",
+   "amount": 0.3
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.0
+ },
+ "level_db": 1.9
+}

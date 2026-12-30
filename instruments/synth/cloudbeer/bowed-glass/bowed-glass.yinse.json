@@ -1,0 +1,95 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "bowed-glass",
+ "zh": "拉玻璃杯",
+ "description": "Bowed glass: a violin bow on the rim of a glass. Pure, cold and slow to speak, with a slight tremble; chords hang in the air like frost. Night scenes, quiet intros",
+ "kind": "pad",
+ "range": [
+  48,
+  88
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0
+  }
+ ],
+ "body": {
+  "shape": "glass",
+  "to": "bell",
+  "morph": 0.0,
+  "play": "bow",
+  "force": 0.5,
+  "hard": 0.25,
+  "at": 0.1,
+  "decay": 2,
+  "damp": 0.3,
+  "wide": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.3,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 1.2
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 4.5,
+   "delay": 0.35,
+   "rise": 0.5
+  }
+ ],
+ "macros": [
+  {
+   "name": "press",
+   "value": 0.0
+  },
+  {
+   "name": "bell",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 0.08
+  },
+  {
+   "source": "press",
+   "target": "body.hard",
+   "amount": 0.5
+  },
+  {
+   "source": "bell",
+   "target": "body.morph",
+   "amount": 0.5
+  },
+  {
+   "source": "wheel",
+   "target": "body.hard",
+   "amount": 0.3
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.3,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": -4.1
+}

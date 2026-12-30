@@ -1,0 +1,31 @@
+{
+  "name": "iron-reed",
+  "owner": "cloudbeer",
+  "zh": "铁块上的簧片",
+  "family": "synth",
+  "description": "Iron reed: a reed fixed to a plate of iron, which nobody could build. It blows like a horn and rings like scrap metal. A growling lead for low registers, mono with a short slide",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "The sound is the material, not a wavetable: the oscillator is silent."
+  },
+  "macros": {
+    "bite": "a harder reed",
+    "dull": "the iron rings less"
+  },
+  "made": {
+    "date": "2026-12-30",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs a muser newer than 0.10.2."
+  },
+  "tags": [
+    "in tune",
+    "warm",
+    "steady",
+    "wide",
+    "held"
+  ]
+}

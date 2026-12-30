@@ -1,0 +1,93 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "rising-harmonics",
+ "zh": "泛音一个个来",
+ "description": "Rising harmonics: the note arrives in pieces - first the lowest, then one harmonic after another over two seconds, like lights going on up a tower. Held notes; each key is a small arpeggio of its own",
+ "kind": "keys",
+ "range": [
+  33,
+  72
+ ],
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.6,
+   "partials": {
+    "roll": 1.8,
+    "breathe": 0.3,
+    "rate": 0.7,
+    "wide": 0.9
+   }
+  }
+ ],
+ "tables": {
+  "a": {
+   "harmonics": [
+    1.0,
+    0.7407,
+    0.5882,
+    0.4878,
+    0.4167,
+    0.3636,
+    0.3226,
+    0.2899,
+    0.2632,
+    0.241,
+    0.2222,
+    0.2062,
+    0.1923,
+    0.1802,
+    0.1695,
+    0.16,
+    0.1515,
+    0.1439,
+    0.137,
+    0.1307,
+    0.125,
+    0.1198,
+    0.1149,
+    0.1105
+   ]
+  }
+ },
+ "voice": {
+  "polyphony": 10
+ },
+ "env": {
+  "amp": {
+   "attack": 0.005,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 1.0
+  }
+ },
+ "macros": [
+  {
+   "name": "iron",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "iron",
+   "target": "osc1.shift",
+   "amount": 0.5
+  },
+  {
+   "source": "wheel",
+   "target": "osc1.stretch",
+   "amount": 0.1
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.25,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 3.4
+}

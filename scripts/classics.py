@@ -45,7 +45,9 @@ def synth(name, zh, kind, desc, rng, fit, macros_doc, *, version=None, date=DATE
     meta = {"name": name, "owner": OWNER, "zh": zh, "family": "synth", "description": desc, "source": SRC,
             "swap": {"fit": fit[0], "note": fit[1]}, "macros": macros_doc,
             "made": {"date": date, "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
-                     + (" Needs muser 0.10.2 or later." if version == 3 else " Needs muser 0.10.1 or later (more than two oscillators)." if v2 else "")}}
+                     + (" Needs a muser newer than 0.10.2." if version == 4 else " Needs muser 0.10.2 or later." if version == 3 else " Needs muser 0.10.1 or later (more than two oscillators)." if v2 else "")}}
+    old = os.path.join(d, "meta.json")
+    if os.path.isfile(old) and "tags" in json.load(open(old)): meta["tags"] = json.load(open(old))["tags"]      # scripts/tags.py 量出来的，留着
     json.dump(meta, open(os.path.join(d, "meta.json"), "w"), ensure_ascii=False, indent=2)
     ALL.append((name, kind, rng, bool(body.get("arp")), body.get("voice", {}).get("mono", False)))
 LOOSE = lambda note="Any table rich in harmonics.": ("loose", note)

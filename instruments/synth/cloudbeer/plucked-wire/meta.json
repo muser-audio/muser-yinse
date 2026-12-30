@@ -1,0 +1,32 @@
+{
+  "name": "plucked-wire",
+  "owner": "cloudbeer",
+  "zh": "拨一根钢丝",
+  "family": "synth",
+  "description": "Plucked wire: a steel string picked near its end, over a wooden box. No recording and no wavetable: the string is worked out while it rings, so every key and every strength is its own. Between a harp and a guitar",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "The sound is the material, not a wavetable: the oscillator is silent."
+  },
+  "macros": {
+    "edge": "a harder pick, closer to the end",
+    "short": "damps the string"
+  },
+  "made": {
+    "date": "2026-12-30",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs a muser newer than 0.10.2."
+  },
+  "tags": [
+    "in tune",
+    "warm",
+    "steady",
+    "wide",
+    "punchy",
+    "plucked"
+  ]
+}

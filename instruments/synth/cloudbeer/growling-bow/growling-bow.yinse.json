@@ -1,0 +1,100 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "growling-bow",
+ "zh": "越拉越狠",
+ "description": "Growling bow: a heavy string on its way to being an iron bar, and a bow that presses harder and harder over two beats until it chokes, then starts again. Hold a note and it works by itself. Dark, physical bass lines, mono",
+ "kind": "bass",
+ "range": [
+  28,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0
+  }
+ ],
+ "body": {
+  "shape": "string",
+  "to": "bar",
+  "play": "bow",
+  "force": 0.4,
+  "hard": 0.0,
+  "at": 0.2,
+  "decay": 1,
+  "damp": 0.45
+ },
+ "env": {
+  "amp": {
+   "attack": 0.02,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 0.3
+  }
+ },
+ "lfo": [
+  {
+   "shape": "saw_up",
+   "beats": 2
+  }
+ ],
+ "macros": [
+  {
+   "name": "press",
+   "value": 0.0
+  },
+  {
+   "name": "open",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "body.hard",
+   "amount": 0.8
+  },
+  {
+   "source": "lfo1",
+   "target": "body.at",
+   "amount": -0.12
+  },
+  {
+   "source": "lfo1",
+   "target": "body.morph",
+   "amount": 0.12
+  },
+  {
+   "source": "press",
+   "target": "body.hard",
+   "amount": 0.3
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  },
+  {
+   "source": "wheel",
+   "target": "body.hard",
+   "amount": 0.3
+  }
+ ],
+ "filter": {
+  "model": "ladder",
+  "cutoff": 3500,
+  "resonance": 0.2,
+  "drive_db": 4
+ },
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.05
+ },
+ "level_db": 2.1
+}

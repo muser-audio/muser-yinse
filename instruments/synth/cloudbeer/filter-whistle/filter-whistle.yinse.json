@@ -1,0 +1,78 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "filter-whistle",
+ "zh": "滤波器的口哨",
+ "description": "Filter whistle: there is hardly an oscillator here - a ladder filter turned up until it sings by itself, played from the keys. Pure, a little unsteady, sliding between notes. A lonely lead, mono",
+ "kind": "lead",
+ "range": [
+  48,
+  84
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.05
+  }
+ ],
+ "filter": {
+  "model": "ladder",
+  "cutoff": 523.26,
+  "resonance": 1.0,
+  "keytrack": 1.0
+ },
+ "env": {
+  "amp": {
+   "attack": 0.03,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.3
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 5.3,
+   "delay": 0.4,
+   "rise": 0.5
+  }
+ ],
+ "macros": [
+  {
+   "name": "breath",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "filter.cutoff",
+   "amount": 0.03
+  },
+  {
+   "source": "breath",
+   "target": "osc1.level",
+   "amount": 0.3
+  }
+ ],
+ "effects": [
+  {
+   "type": "delay",
+   "time_beats": 0.75,
+   "feedback": 0.35,
+   "mix": 0.25,
+   "tone_hz": 3500,
+   "ping_pong": 1.0
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.09
+ },
+ "level_db": 10.4
+}

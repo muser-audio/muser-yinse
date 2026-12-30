@@ -1,0 +1,32 @@
+{
+  "name": "iron-sheet",
+  "owner": "cloudbeer",
+  "zh": "一块铁皮",
+  "family": "synth",
+  "description": "Iron sheet: a big plate of iron hit hard. It has no real note: low keys are a scrapyard gong, high ones a pan. For accents, transitions and scenes, one hit at a time",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "The sound is the material, not a wavetable: the oscillator is silent."
+  },
+  "macros": {
+    "soft": "a mallet instead of a hammer",
+    "dull": "someone's hand on the plate"
+  },
+  "made": {
+    "date": "2026-12-30",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs a muser newer than 0.10.2."
+  },
+  "tags": [
+    "bell-like",
+    "bright",
+    "steady",
+    "wide",
+    "punchy",
+    "plucked"
+  ]
+}

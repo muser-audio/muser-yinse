@@ -1,0 +1,108 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "talking-bass",
+ "zh": "会说话的贝斯",
+ "description": "Talking bass: three saws through a driven ladder filter and then a mouth, whose vowel moves once a beat. It says something like 'wow-ee-ah' on every note. Bass lines that answer the singer, mono",
+ "kind": "bass",
+ "range": [
+  24,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "unison": {
+    "voices": 3,
+    "detune": 0.08,
+    "blend": 0.7,
+    "spread": 0.8
+   }
+  }
+ ],
+ "filter": {
+  "model": "ladder",
+  "cutoff": 2500,
+  "resonance": 0.2,
+  "drive_db": 10
+ },
+ "filter2": {
+  "model": "vowel",
+  "cutoff": 1000,
+  "resonance": 0.75
+ },
+ "env": {
+  "amp": {
+   "attack": 0.004,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.08
+  }
+ },
+ "lfo": [
+  {
+   "shape": [
+    [
+     0,
+     0.75
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.65,
+     0.5
+    ],
+    [
+     1,
+     0.75
+    ]
+   ],
+   "beats": 1
+  }
+ ],
+ "macros": [
+  {
+   "name": "mouth",
+   "value": 0.0
+  },
+  {
+   "name": "drive",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "filter2.morph",
+   "amount": 1.0
+  },
+  {
+   "source": "mouth",
+   "target": "filter2.morph",
+   "amount": 0.5
+  },
+  {
+   "source": "drive",
+   "target": "filter.cutoff",
+   "amount": 2.0
+  },
+  {
+   "source": "wheel",
+   "target": "filter2.cutoff",
+   "amount": 0.7
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": false,
+  "glide": 0.03
+ },
+ "level_db": 5.0
+}

@@ -1,0 +1,31 @@
+{
+  "name": "growling-bow",
+  "owner": "cloudbeer",
+  "zh": "越拉越狠",
+  "family": "synth",
+  "description": "Growling bow: a heavy string on its way to being an iron bar, and a bow that presses harder and harder over two beats until it chokes, then starts again. Hold a note and it works by itself. Dark, physical bass lines, mono",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "The sound is the material, not a wavetable: the oscillator is silent."
+  },
+  "macros": {
+    "press": "presses harder from the start",
+    "open": "opens the filter"
+  },
+  "made": {
+    "date": "2026-12-30",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs a muser newer than 0.10.2."
+  },
+  "tags": [
+    "in tune",
+    "dark",
+    "moving",
+    "soft",
+    "held"
+  ]
+}

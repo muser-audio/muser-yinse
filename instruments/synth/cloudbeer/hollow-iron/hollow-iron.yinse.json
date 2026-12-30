@@ -1,0 +1,85 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "hollow-iron",
+ "zh": "空心的铁",
+ "description": "Hollow iron: every harmonic but the first is moved up by half a note's worth, which is what iron pipes sound like. Clear enough for tunes, strange enough to be noticed",
+ "kind": "bell",
+ "range": [
+  48,
+  88
+ ],
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.6,
+   "partials": {
+    "shift": 0.5,
+    "decay": 6,
+    "damp": 0.35,
+    "wide": 0.6
+   }
+  }
+ ],
+ "tables": {
+  "a": {
+   "harmonics": [
+    1,
+    0.5,
+    0.35,
+    0.22,
+    0.16,
+    0.1,
+    0.08,
+    0.06,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.02,
+    0.02,
+    0.02,
+    0.015
+   ]
+  }
+ },
+ "voice": {
+  "polyphony": 10
+ },
+ "env": {
+  "amp": {
+   "attack": 0.001,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 1.5
+  }
+ },
+ "macros": [
+  {
+   "name": "twist",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "twist",
+   "target": "osc1.shift",
+   "amount": 0.35
+  },
+  {
+   "source": "wheel",
+   "target": "osc1.shift",
+   "amount": 0.2
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.2,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 6.2
+}

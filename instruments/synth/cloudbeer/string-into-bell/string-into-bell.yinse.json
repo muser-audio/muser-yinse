@@ -1,0 +1,87 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "string-into-bell",
+ "zh": "弦变成钟",
+ "description": "String into bell: plucked, it is a string; while it rings it slowly turns into a bell. The change takes a second and a half, so long notes tell the whole story and short ones stay a harp. Openings, endings, a melody with room around it",
+ "kind": "bell",
+ "range": [
+  40,
+  88
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0
+  }
+ ],
+ "body": {
+  "shape": "string",
+  "to": "bell",
+  "play": "pluck",
+  "decay": 9,
+  "damp": 0.25,
+  "hard": 0.6,
+  "at": 0.17,
+  "wide": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.001,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 2.0
+  },
+  "env2": {
+   "attack": 1.6,
+   "decay": 1,
+   "sustain": 1,
+   "release": 1,
+   "curve": 0
+  }
+ },
+ "macros": [
+  {
+   "name": "bell",
+   "value": 0.0
+  },
+  {
+   "name": "hard",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "body.morph",
+   "amount": 1.0
+  },
+  {
+   "source": "bell",
+   "target": "body.morph",
+   "amount": 1.0
+  },
+  {
+   "source": "hard",
+   "target": "body.hard",
+   "amount": 0.4
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": 4.8
+}

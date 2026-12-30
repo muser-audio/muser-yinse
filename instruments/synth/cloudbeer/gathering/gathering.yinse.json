@@ -1,0 +1,94 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "gathering",
+ "zh": "从乱到齐",
+ "description": "Gathering: every note begins as a mess of harmonics and pulls itself together within two and a half seconds until it is in tune. Slow chords or a slow bass line; the arrival is the event",
+ "kind": "pad",
+ "range": [
+  33,
+  76
+ ],
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.6,
+   "partials": {
+    "breathe": 0.5,
+    "rate": 1.2,
+    "wide": 1,
+    "seed": 5
+   }
+  }
+ ],
+ "tables": {
+  "a": {
+   "frames": [
+    "saw",
+    "square",
+    "sine"
+   ]
+  }
+ },
+ "voice": {
+  "polyphony": 10
+ },
+ "filter": {
+  "model": "lp12",
+  "cutoff": 3500,
+  "resonance": 0.1,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.3,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 1.0
+  },
+  "env2": {
+   "attack": 0,
+   "decay": 2.6,
+   "sustain": 0,
+   "release": 0.3,
+   "curve": 0
+  }
+ },
+ "macros": [
+  {
+   "name": "chaos",
+   "value": 0.0
+  },
+  {
+   "name": "open",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "osc1.scatter",
+   "amount": 1.4
+  },
+  {
+   "source": "chaos",
+   "target": "osc1.scatter",
+   "amount": 0.5
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.25,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 8.6
+}

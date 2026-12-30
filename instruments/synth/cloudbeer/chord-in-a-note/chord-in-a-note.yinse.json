@@ -1,0 +1,99 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "chord-in-a-note",
+ "zh": "一个音开成和弦",
+ "description": "Chord in a note: play one key. It starts as a saw, and over two seconds its harmonics lean towards a minor seventh until the single note is a chord - one sound, not four. Play roots, not chords",
+ "kind": "pad",
+ "range": [
+  33,
+  64
+ ],
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.6,
+   "partials": {
+    "notes": [
+     0,
+     3,
+     7,
+     10
+    ],
+    "wide": 0.7,
+    "breathe": 0.35,
+    "rate": 0.6
+   }
+  }
+ ],
+ "tables": {
+  "a": {
+   "frames": [
+    "saw",
+    "square",
+    "sine"
+   ]
+  }
+ },
+ "voice": {
+  "polyphony": 10
+ },
+ "filter": {
+  "model": "lp12",
+  "cutoff": 4500,
+  "resonance": 0.1,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.02,
+   "decay": 1.0,
+   "sustain": 1.0,
+   "release": 0.8
+  },
+  "env2": {
+   "attack": 2.2,
+   "decay": 1,
+   "sustain": 1,
+   "release": 0.5,
+   "curve": 0
+  }
+ },
+ "macros": [
+  {
+   "name": "chord",
+   "value": 0.0
+  },
+  {
+   "name": "open",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "osc1.pull",
+   "amount": 1.0
+  },
+  {
+   "source": "chord",
+   "target": "osc1.pull",
+   "amount": 1.0
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 1.0
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.2,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 8.6
+}

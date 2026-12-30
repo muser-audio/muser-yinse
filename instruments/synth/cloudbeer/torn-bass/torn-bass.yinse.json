@@ -1,0 +1,105 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 4,
+ "name": "torn-bass",
+ "zh": "撕开的贝斯",
+ "description": "Torn bass: one oscillator shakes the cutoff of a screaming filter at audio speed, and a half-beat curve decides how hard - every half beat the note rips open and closes again. Heavy electronic drops, mono",
+ "kind": "bass",
+ "range": [
+  24,
+  55
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.35,
+   "octave": -1
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6
+  }
+ ],
+ "filter": {
+  "model": "ms20",
+  "cutoff": 500,
+  "resonance": 0.7,
+  "drive_db": 5,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.003,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.08
+  }
+ },
+ "lfo": [
+  {
+   "shape": [
+    [
+     0,
+     0
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "beats": 0.5
+  }
+ ],
+ "macros": [
+  {
+   "name": "tear",
+   "value": 0.0
+  },
+  {
+   "name": "dark",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "filter.fm",
+   "amount": 9
+  },
+  {
+   "source": "lfo1",
+   "target": "filter.cutoff",
+   "amount": 1.0
+  },
+  {
+   "source": "tear",
+   "target": "filter.fm",
+   "amount": 6
+  },
+  {
+   "source": "dark",
+   "target": "filter.cutoff",
+   "amount": -1.5
+  },
+  {
+   "source": "wheel",
+   "target": "filter.fm",
+   "amount": 4
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": false,
+  "glide": 0.03
+ },
+ "level_db": 2.9
+}

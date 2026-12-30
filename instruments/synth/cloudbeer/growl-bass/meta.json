@@ -19,5 +19,12 @@
   "made": {
     "date": "2026-12-14",
     "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
-  }
+  },
+  "tags": [
+    "unpitched",
+    "dark",
+    "moving",
+    "punchy",
+    "held"
+  ]
 }

@@ -87,6 +87,12 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 - 六个包络；左右相位：[`unfolding-flower`](instruments/synth/cloudbeer/unfolding-flower/) 一瓣一瓣打开、[`turning-room`](instruments/synth/cloudbeer/turning-room/) 房间在转
 - 四角各一件声音（`vector`）：[`four-weathers`](instruments/synth/cloudbeer/four-weathers/) 四种天气、[`corner-steps`](instruments/synth/cloudbeer/corner-steps/) 四角跳格子
 
+下面这些要比 0.10.2 新的 muser：
+
+- 有脾气的滤波器（`diode`、`ms20`、`ladder`、`vowel`，两个一起用）：[`diode-acid`](instruments/synth/cloudbeer/diode-acid/)、[`talking-bass`](instruments/synth/cloudbeer/talking-bass/)、[`torn-bass`](instruments/synth/cloudbeer/torn-bass/)、[`filter-whistle`](instruments/synth/cloudbeer/filter-whistle/)、[`breathing-saws`](instruments/synth/cloudbeer/breathing-saws/)
+- 会响的材料，拨、敲、拉、吹，真有的和造不出来的（`body`）：[`plucked-wire`](instruments/synth/cloudbeer/plucked-wire/)、[`struck-glass`](instruments/synth/cloudbeer/struck-glass/)、[`iron-sheet`](instruments/synth/cloudbeer/iron-sheet/)、[`reed-tube`](instruments/synth/cloudbeer/reed-tube/)、[`bowed-glass`](instruments/synth/cloudbeer/bowed-glass/)、[`string-into-bell`](instruments/synth/cloudbeer/string-into-bell/)、[`iron-reed`](instruments/synth/cloudbeer/iron-reed/)、[`saws-in-a-plate`](instruments/synth/cloudbeer/saws-in-a-plate/)、[`growling-bow`](instruments/synth/cloudbeer/growling-bow/)
+- 挪了位置的泛音（`partials`）：[`saw-becomes-bell`](instruments/synth/cloudbeer/saw-becomes-bell/)、[`hollow-iron`](instruments/synth/cloudbeer/hollow-iron/)、[`dust-cloud`](instruments/synth/cloudbeer/dust-cloud/)、[`gathering`](instruments/synth/cloudbeer/gathering/)、[`chord-in-a-note`](instruments/synth/cloudbeer/chord-in-a-note/)、[`one-finger-chords`](instruments/synth/cloudbeer/one-finger-chords/)、[`rising-harmonics`](instruments/synth/cloudbeer/rising-harmonics/)、[`glass-chimes`](instruments/synth/cloudbeer/glass-chimes/)、[`breathing-bass`](instruments/synth/cloudbeer/breathing-bass/)
+
 ### Versilian Community Sample Library
 
 从 [Versilian Community Sample Library](https://github.com/sgossner/VCSL)（CC0）提取的 84 件乐器，owner 都是 `vcsl`，由一条命令做出来：[`scripts/vcsl.py`](scripts/vcsl.py)。其中 `marimba`、`xylophone`、`glockenspiel`、`timpani`、`concert-harp` 和 `strike/vsco/marimba`、`xylophone`、`glockenspiel`、`timpani`、`pluck/vsco/harp` 是同一批录音，用得更多：马林巴 30 个采样（VSCO 那件的 10 个都在里面），木琴 16 个（8 个都在）另有软槌、硬槌，钟琴 18 个（6 个都在），定音鼓 15 个（14 个里有 8 个），竖琴 45 个、两层力度（23 个里有 20 个）。两边都保留，VSCO 那几件不变。
@@ -197,6 +203,8 @@ scripts/index.py     检查 meta.json，生成 index.json
 scripts/vsco.py      从 VSCO 2 CE 做出 instruments/*/vsco/ 的全部乐器
 scripts/cello.py     从 Karoryfer x bigcat cello 做出 bow/karoryfer/cello、cello-staccato
 scripts/alive.py     做“会自己动”的那批合成器音色
+scripts/materials.py 做滤波器有脾气、材料会响、泛音挪了位置的那批合成器音色
+scripts/tags.py      量出音色浏览器照着挑的那几个词（暗、宽、拨弦……）
 scripts/voices.py    用振荡器做美声的人声（独唱两件，合唱四个声部）、呼麦和泛音歌手·清唱
 index.json           全部乐器和效果器数据的清单
 local/               中间的录音、处理记录（不进仓库）
