@@ -4071,6 +4071,72 @@
       "kb": 602
     },
     {
+      "spec": "yinse:kit/freesound/lion-dance",
+      "owner": "freesound",
+      "name": "lion-dance",
+      "zh": "舞狮（醒狮）锣鼓：狮鼓、高边锣、大镲",
+      "description": "Lion-dance percussion: lion drums, high-edged gong, big cymbals: 10 pieces on keys 36-57, taken apart from recordings of real lion-dance troupes. The gong and the cymbals ring until their muted stroke.",
+      "license": "CC-BY-4.0",
+      "range": [
+        36,
+        57
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "lion_drum",
+          "狮鼓"
+        ],
+        [
+          37,
+          "drum_rim",
+          "敲鼓边"
+        ],
+        [
+          38,
+          "lion_drum_2",
+          "狮鼓（第二面，更亮）"
+        ],
+        [
+          39,
+          "sticks",
+          "鼓槌相碰"
+        ],
+        [
+          42,
+          "cymbals_muted",
+          "大镲（闷）"
+        ],
+        [
+          44,
+          "cymbals_2_muted",
+          "大镲第二副（闷）"
+        ],
+        [
+          49,
+          "cymbals",
+          "大镲"
+        ],
+        [
+          53,
+          "gong",
+          "高边锣"
+        ],
+        [
+          54,
+          "gong_muted",
+          "高边锣（按住）"
+        ],
+        [
+          57,
+          "cymbals_2",
+          "大镲第二副"
+        ]
+      ],
+      "kb": 340
+    },
+    {
       "spec": "yinse:kit/freesound/samba",
       "owner": "freesound",
       "name": "samba",

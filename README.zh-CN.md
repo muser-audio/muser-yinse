@@ -133,6 +133,7 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 [Freesound](https://freesound.org) 上以 CC0 或 CC BY 发布的单音、单击，按量出来的音高放到键上（或从一段长录音里切出来），由 [`scripts/sfzlib.py`](scripts/sfzlib.py) 转换；[`scripts/freesound.py`](scripts/freesound.py) 能重新下载（要一个免费的 Freesound 账号）并重切。每件的 `meta.json` 列着用到的声音：
 
 - **森巴** [`samba`](instruments/kit/freesound/samba/)（苏尔多开放 / 闷音、卡夏、潘德罗、坦博林开放 / 闷音、阿哥哥、沙铃、奎卡高 / 低；21 件，键 35-82；署名："Samba percussion from Freesound: CWBudde, Paulo_Gonçalves, reinsamba (CC BY 4.0); MeanRaccoon, plotzki, Sassaby, BlueCircleSounds, CamTarn (CC0)"）。
+- **舞狮（醒狮）锣鼓** [`lion-dance`](instruments/kit/freesound/lion-dance/)（狮鼓两面、敲鼓边、碰鼓槌、高边锣（响着、按住）、大镲两副（响着、闷）；10 件，键 36-57，用 [`scripts/lion_dance.py`](scripts/lion_dance.py) 从真的舞狮合奏录音里拆出来的。署名："Lion-dance percussion from Freesound: YouMightLikeThis, kevp888 (CC BY 4.0); bobbers0n (CC0)"）。
 - **中国锣鼓（民间）** [`chinese-luogu`](instruments/kit/freesound/chinese-luogu/)（不是京剧那套：大鼓、南狮鼓、堂鼓、排鼓五只、大镲、小镲、大锣、抄锣、小锣、木鱼五个、大木鱼、梆子、云锣七面；31 件，键 36-86。堂鼓、排鼓、小镲、云锣是借的：别的鼓、镲、锣移调到它们的音高；大镲是军乐对镲。京剧锣鼓见 `kit/cloudbeer/jingju-luogu`。署名："Chinese percussion from Freesound: Jagadamba, pjcohen, George_Papargyris (CC BY 4.0); sazanami12, CAT-FOX_ALEX, hollandm (CC0)"）。
 - **塔布拉鼓** [`tabla`](instruments/kit/mmiron/tabla/)（左手 bayan 的击法在键 36-39，右手 dayan 在 48-58；mmiron，CC0）。
 - **拨的**：[`gayageum`](instruments/pluck/spt3125/gayageum/)（韩国伽倻琴，23 根弦，C2-D5；CC0）、[`kanun`](instruments/pluck/barisbozkurt/kanun/)（土耳其卡农琴 kanun / qanun，F3-D#6，从一段半音阶里切出来；CC0）、[`baglama`](instruments/pluck/fcerim/baglama/)（短颈萨兹，G2-E4，只取离平均律 30 音分以内的品；CC0）。

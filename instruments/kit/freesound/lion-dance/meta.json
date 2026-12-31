@@ -1,0 +1,22 @@
+{
+  "name": "lion-dance",
+  "owner": "freesound",
+  "zh": "舞狮（醒狮）锣鼓：狮鼓、高边锣、大镲",
+  "family": "kit",
+  "description": "Lion-dance percussion: lion drums, high-edged gong, big cymbals: 10 pieces on keys 36-57, taken apart from recordings of real lion-dance troupes. The gong and the cymbals ring until their muted stroke.",
+  "source": {
+    "title": "Lion-dance performances on Freesound, taken apart for muser-yinse",
+    "url": "https://freesound.org",
+    "author": "Freesound users bobbers0n (712299), YouMightLikeThis (786494), kevp888 (725104)",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.10.2",
+    "date": "2026-12-31",
+    "recordings": 25,
+    "compare_db": 1.41,
+    "kit_version": 2,
+    "command": "python3 scripts/lion_dance.py  # muser yinse extract --kit",
+    "notes": "Two troupes: play 36 with 49 (712299, CC0) and 38 with 57 (786494, CC BY 4.0), or mix them; the gong (786494) serves both. Nobody has published single strokes of a lion-dance gong or cymbals under a free licence, so these come out of the ensemble. Drums, rim (725104, CC BY 4.0), sticks and gong: strokes with nothing beside them, cut before the next stroke; the tail that the next stroke covers continues with the stroke's own partials. Cymbals: the band levels of eight or ten clashes averaged, the gong's lines and the drum taken out, made again from dense partials and noise. Estimated, not measured: the cymbals after 0.2 s, the gong after 0.3 s, the soft cymbal layers (the loud clash, quieter and darker) and the muted cymbals (the open ones damped). compare_db is against these single strokes, not against the ensemble. Credit: \"Lion-dance percussion from Freesound: YouMightLikeThis, kevp888 (CC BY 4.0); bobbers0n (CC0)\"."
+  }
+}
