@@ -3492,6 +3492,107 @@
       "kb": 62
     },
     {
+      "spec": "yinse:kit/cloudbeer/lion-dance-full",
+      "owner": "cloudbeer",
+      "name": "lion-dance-full",
+      "zh": "舞狮（醒狮）锣鼓全套：大小两面狮鼓、高边锣两面、广钹、大钹",
+      "description": "Southern lion-dance (醒狮) percussion: a big and a mid lion drum, rim, shell and sticks, two high-edged gongs, lion cymbals and large cymbals: 17 pieces on keys 35-57, near General MIDI. The gongs and cymbals ring until their muted stroke (54 stops 53, 52 stops 51, 42 stops 49 and 46, 44 stops 57), the pressed big drum (43) stops 35.",
+      "license": "web",
+      "range": [
+        35,
+        57
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          35,
+          "big_drum",
+          "大狮鼓（鼓心）"
+        ],
+        [
+          36,
+          "drum",
+          "狮鼓（鼓心）"
+        ],
+        [
+          37,
+          "rim",
+          "敲鼓边"
+        ],
+        [
+          38,
+          "rimshot",
+          "狮鼓（连边带皮）"
+        ],
+        [
+          39,
+          "sticks",
+          "鼓槌相碰"
+        ],
+        [
+          40,
+          "shell",
+          "敲鼓身"
+        ],
+        [
+          41,
+          "drum_off",
+          "狮鼓（偏外）"
+        ],
+        [
+          42,
+          "cymbals_muted",
+          "广钹（闷）"
+        ],
+        [
+          43,
+          "big_drum_pressed",
+          "大狮鼓（手按着打）"
+        ],
+        [
+          44,
+          "cymbals_2_muted",
+          "大钹（闷）"
+        ],
+        [
+          46,
+          "cymbals_rub",
+          "广钹（两片相磨）"
+        ],
+        [
+          49,
+          "cymbals",
+          "广钹"
+        ],
+        [
+          51,
+          "big_gong",
+          "大高边锣（40 公分）"
+        ],
+        [
+          52,
+          "big_gong_muted",
+          "大高边锣（按住）"
+        ],
+        [
+          53,
+          "gong",
+          "高边锣"
+        ],
+        [
+          54,
+          "gong_muted",
+          "高边锣（按住）"
+        ],
+        [
+          57,
+          "cymbals_2",
+          "大钹"
+        ]
+      ],
+      "kb": 528
+    },
+    {
       "spec": "yinse:kit/drumgizmo/drs-kit",
       "owner": "drumgizmo",
       "name": "drs-kit",

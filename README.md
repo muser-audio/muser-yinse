@@ -153,6 +153,10 @@ These libraries are published freely on GitHub but say nothing about a license (
 - From S. Christian Collins's SFZ conversions of old GigaSampler libraries (`yinse:…/sccollins/…`): [`ovation-guitar`](instruments/pluck/sccollins/ovation-guitar/) (an Ovation steel-string, E2-B4), [`mandolin`](instruments/pluck/sccollins/mandolin/) (G3-A6), [`lap-harp`](instruments/pluck/sccollins/lap-harp/) (a picked lap harp, C4-E5), [`steel-pan`](instruments/strike/sccollins/steel-pan/) (double-second steel pans, F#3-B5), [`marimba-terkelsen`](instruments/strike/sccollins/marimba-terkelsen/) (C3-C7, three dynamics).
 - [`clavinet`](instruments/pluck/jlearman/clavinet/) (a Clavinet, F1-E6, five dynamics), [`tanbur`](instruments/pluck/behdad/tanbur/) (a Kurdish tanbur, C3-C4), [`trumpet-fortissimo`](instruments/blow/g8009/trumpet-fortissimo/) (trumpet, F3-D5, five dynamics), [`fire-lyre`](instruments/pluck/drmarkreuter/fire-lyre/) (a small lyre, D4-E5), [`toy-piano`](instruments/strike/drmarkreuter/toy-piano/) (C4-F5), [`low-whistle`](instruments/blow/triyop/low-whistle/) (a low whistle in D, D4-F#5), [`viola-da-gamba`](instruments/bow/bobobo/viola-da-gamba/) (a viol, bowed, C3-A4).
 
+### Sourced from the web
+
+- **Lion-dance percussion, full set** [`lion-dance-full`](instruments/kit/cloudbeer/lion-dance-full/) (`yinse:kit/cloudbeer/lion-dance-full`; southern lion dance 醒狮: a big and a mid lion drum, rim, shell, sticks, two high-edged gongs and two pairs of cymbals, open and muted; 17 pieces on keys 35-57), by [`scripts/lion_dance_full`](scripts/lion_dance_full/). Sounds sourced from the web; if anything here infringes your rights, tell us (open an issue) and it is removed at once. Sticks: YouMightLikeThis (Freesound, CC BY 4.0).
+
 ## Effect models
 
 The data of amps, speaker cabinets and pedals is in this library too (`effects/`), written `yinse:…` like the instruments. muser has the algorithm, a model here is the numbers of one piece of gear; the formats and how to add one are in [docs/effects.md](docs/effects.md).

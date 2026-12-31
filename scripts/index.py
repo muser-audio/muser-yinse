@@ -16,8 +16,9 @@ FAMILIES = {"strike", "pluck", "kit", "blow", "bow", "synth", "rack", "drum"}
 FORMATS = {"strike": "muser-yinse-modal", "pluck": "muser-yinse-modal", "kit": "muser-yinse-kit", "blow": "muser-yinse-held", "bow": "muser-yinse-held", "synth": "muser-yinse-synth", "rack": "muser-yinse-rack", "drum": "muser-yinse-drum"}
 # 允许再分发与衍生作品的录音许可证（SPDX）。
 # unknown：来源公开放出、没写许可证（作者也没说不许）。维护者决定先收；作者或权利人有异议就删。LICENSE.txt 里写明。
+# web：声音来源网络，如有侵权，马上删除。
 # GPL-3.0-or-later：meta.json 里要有 license_note 说明有没有"用它做的音乐不受 GPL 约束"的例外条款（FreePats 的有，Kay 班卓没有，维护者决定收），条款全文放在乐器旁边的 LICENSE.txt。
-LICENSES = {"CC0-1.0", "CC-BY-3.0", "CC-BY-4.0", "CC-BY-SA-3.0", "CC-BY-SA-4.0", "MIT", "Apache-2.0", "PDDL-1.0", "public-domain", "Unlicense", "GPL-3.0-or-later", "Artistic-2.0", "CC-BY-SA-2.5", "unknown"}
+LICENSES = {"CC0-1.0", "CC-BY-3.0", "CC-BY-4.0", "CC-BY-SA-3.0", "CC-BY-SA-4.0", "MIT", "Apache-2.0", "PDDL-1.0", "public-domain", "Unlicense", "GPL-3.0-or-later", "Artistic-2.0", "CC-BY-SA-2.5", "unknown", "web"}
 
 
 def readme(d, rel, meta, kit):
@@ -71,6 +72,7 @@ LICENSE_TEXT = {
                 "Do not rely on it for published or commercial work without checking with the source yourself.",
                 "注意：来源公开放出了这些采样，但没写许可证，再分发、使用是否被允许不清楚。维护者决定先收进来，作者或权利人有异议就删（提 issue）。"
                 "发表或商用的作品，请自己先跟来源确认，别依赖它。"),
+    "web": ("Sourced from the web", "", "Sounds sourced from the web; if anything here infringes your rights, tell us (open an issue) and it is removed at once.", "声音来源网络，如有侵权，请提 issue，会马上删除。"),
     "Artistic-2.0": ("The Artistic License 2.0", "https://opensource.org/license/artistic-2-0",
                      "Redistributing this file or a changed version of it: keep the copyright notice and the license with it; this is a modified version of the source "
                      "(what was changed is in meta.json), made freely available; a further changed version must say so in the same way. Music made with it: no conditions; a credit is welcome.",

@@ -153,6 +153,10 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 - S. Christian Collins 从老的 GigaSampler 音源转成 SFZ 的（`yinse:…/sccollins/…`）：[`ovation-guitar`](instruments/pluck/sccollins/ovation-guitar/)（Ovation 钢弦木吉他，E2-B4）、[`mandolin`](instruments/pluck/sccollins/mandolin/)（曼陀林，G3-A6）、[`lap-harp`](instruments/pluck/sccollins/lap-harp/)（拨片弹的膝上竖琴，C4-E5）、[`steel-pan`](instruments/strike/sccollins/steel-pan/)（double second 钢鼓，F#3-B5）、[`marimba-terkelsen`](instruments/strike/sccollins/marimba-terkelsen/)（马林巴，C3-C7，三个力度）。
 - [`clavinet`](instruments/pluck/jlearman/clavinet/)（Clavinet，F1-E6，五个力度）、[`tanbur`](instruments/pluck/behdad/tanbur/)（库尔德坦布尔，C3-C4）、[`trumpet-fortissimo`](instruments/blow/g8009/trumpet-fortissimo/)（小号，F3-D5，五个力度）、[`fire-lyre`](instruments/pluck/drmarkreuter/fire-lyre/)（小里拉琴，D4-E5）、[`toy-piano`](instruments/strike/drmarkreuter/toy-piano/)（玩具钢琴，C4-F5）、[`low-whistle`](instruments/blow/triyop/low-whistle/)（D 调低音哨笛，D4-F#5）、[`viola-da-gamba`](instruments/bow/bobobo/viola-da-gamba/)（维奥尔琴，弓奏，C3-A4）。
 
+### 声音来源网络
+
+- **舞狮（醒狮）锣鼓全套** [`lion-dance-full`](instruments/kit/cloudbeer/lion-dance-full/)（`yinse:kit/cloudbeer/lion-dance-full`；大小两面狮鼓、鼓边、鼓身、鼓槌、高边锣两面、镲两副，开的和闷的；17 件，键 35-57），用 [`scripts/lion_dance_full`](scripts/lion_dance_full/) 做。声音来源网络，如有侵权，请提 issue，会马上删除。鼓槌：YouMightLikeThis（Freesound，CC BY 4.0）。
+
 ## 效果器的数据
 
 音箱、箱体、踏板的数据也在这个库里（`effects/`），写法和乐器一样是 `yinse:…`。muser 里是算法，这里是每一台设备的数；格式和怎么加一件见 [docs/effects.zh-CN.md](docs/effects.zh-CN.md)。

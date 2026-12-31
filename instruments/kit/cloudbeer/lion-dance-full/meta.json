@@ -1,0 +1,22 @@
+{
+  "name": "lion-dance-full",
+  "owner": "cloudbeer",
+  "zh": "舞狮（醒狮）锣鼓全套：大小两面狮鼓、高边锣两面、广钹、大钹",
+  "family": "kit",
+  "description": "Southern lion-dance (醒狮) percussion: a big and a mid lion drum, rim, shell and sticks, two high-edged gongs, lion cymbals and large cymbals: 17 pieces on keys 35-57, near General MIDI. The gongs and cymbals ring until their muted stroke (54 stops 53, 52 stops 51, 42 stops 49 and 46, 44 stops 57), the pressed big drum (43) stops 35.",
+  "source": {
+    "title": "Sounds from the web",
+    "url": "https://github.com/claw-works/muser-yinse/issues",
+    "author": "various; sticks by YouMightLikeThis (Freesound 786494, CC BY 4.0)",
+    "license": "web"
+  },
+  "extracted": {
+    "muser": "0.10.2",
+    "date": "2026-12-31",
+    "recordings": 37,
+    "compare_db": 2.28,
+    "kit_version": 2,
+    "command": "python3 scripts/lion_dance_full/heavy.py && python3 scripts/lion_dance_full/mid.py && python3 scripts/lion_dance_full/full.py  # muser yinse extract --kit",
+    "notes": "Sounds sourced from the web; if anything here infringes your rights, tell us (open an issue) and it is removed at once. To stop a gong, play its muted stroke at velocity 0.3 or less. Estimated, not measured: the low end of the big drum (its recording is compressed) and its softer layers; the soft layers of both gongs and of 49 and 57 (57 also its middle one), which are a louder stroke made quieter and darker; the muted strokes 42 and 52 (the open ones damped); the gongs' tails after 1.2 s (53) and 2.5 s (51), continued with their own partials. The levels between the instruments were set by the proportions in real ensembles; the big drum is 2 dB above the mid one by choice. compare_db is against the single strokes."
+  }
+}
